@@ -1,0 +1,95 @@
+===== SPEAKER COUNTS =====
+DIAGNOSIS
+Healthy                1323
+Parkinson               175
+Alzheimer                87
+MCI                      62
+Alzheimer-Parkinson       2
+Name: count, dtype: int64
+
+===== INCLUSION CRITERIA =====
+INCLUSIVE_CRITERIA   False  True 
+DIAGNOSIS                        
+Alzheimer               60     27
+Alzheimer-Parkinson      2      0
+Healthy                427    896
+MCI                     32     30
+Parkinson                6    169
+
+===== AUDIO AVAILABILITY =====
+PUBLISH_AGREEMENT    False  True 
+DIAGNOSIS                        
+Alzheimer               46     41
+Alzheimer-Parkinson      1      1
+Healthy                460    863
+MCI                     59      3
+Parkinson               80     95
+
+===== AGE DISTRIBUTION =====
+                      count        mean         std   min    25%   50%    75%     max
+DIAGNOSIS                                                                            
+Alzheimer              87.0  102.126437  208.352664  60.0  75.00  80.0  86.00  2022.0
+Alzheimer-Parkinson     2.0   72.500000    6.363961  68.0  70.25  72.5  74.75    77.0
+Healthy              1323.0   68.125472   76.851189  20.0  58.00  65.0  73.00  2022.0
+MCI                    62.0  108.193548  247.122711  63.0  72.00  76.5  82.00  2022.0
+Parkinson             175.0   67.708571   10.836862  41.0  62.00  68.0  74.00    91.0
+
+===== SEX DISTRIBUTION =====
+SEX                  X  female  male
+DIAGNOSIS                           
+Alzheimer            1      63    23
+Alzheimer-Parkinson  0       1     1
+Healthy              2     939   382
+MCI                  1      40    21
+Parkinson            0      71   104
+
+Processing Healthy...
+
+Processing Parkinson...
+
+===== TASK RESPONSE COUNTS =====
+task       naming  pataka  phonation  picture
+diagnosis                                    
+Healthy     81404    1323       1323     6613
+Parkinson   10751     175        175      875
+
+===== FEATURE DIMENSIONS =====
+       neuro_features  gemaps_features  trill_features
+count   102639.000000         102639.0        102639.0
+mean        27.959353             62.0          2048.0
+std          1.066060              0.0             0.0
+min          0.000000             62.0          2048.0
+25%         28.000000             62.0          2048.0
+50%         28.000000             62.0          2048.0
+75%         28.000000             62.0          2048.0
+max         28.000000             62.0          2048.0
+
+===== FEATURE AVAILABILITY BY TASK =====
+                     neuro_valid  gemaps_valid  trill_valid
+diagnosis task                                             
+Healthy   naming           27.96          62.0       2048.0
+          pataka           28.00          62.0       2048.0
+          phonation        28.00          62.0       2048.0
+          picture          27.98          62.0       2048.0
+Parkinson naming           27.92          62.0       2048.0
+          pataka           28.00          62.0       2048.0
+          phonation        28.00          62.0       2048.0
+          picture          28.00          62.0       2048.0
+
+===== FEATURES BY AUDIO AVAILABILITY =====
+                 neuro_valid  gemaps_valid  trill_valid
+audio_available                                        
+False                  27.96          62.0       2048.0
+True                   27.96          62.0       2048.0
+
+===== COMPLETE TRILL EMBEDDINGS =====
+trill_valid   True
+diagnosis         
+Healthy      90663
+Parkinson    11976
+
+===== TOTAL VALID FEATURE VALUES =====
+neuro_valid       2869720
+gemaps_valid      6363618
+trill_valid     210204672
+dtype: int64

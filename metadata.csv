@@ -1,0 +1,1066 @@
+SPEAKER_CODE,AGE,COFFEE,DIAGNOSIS,EDUCATION_GRATUATED_SCHOOL,EDUCATION_YEARS,FAMILY,INCLUSIVE_CRITERIA,LOW_QUALITY,MOCA,PUBLISH_AGREEMENT,RECORDED,SEX,WAIS,ANNOTATION,label
+3fii51uj01,69.0,Yes,Healthy,University,18,no occurrence,True,False,28,False,2021-06-05T17:48:25+02:00,female,0,True,0
+3fii6h0v01,73.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,False,2021-07-05T14:45:09+02:00,female,8,True,0
+3fii74os01,53.0,Yes,Healthy,Secondary,14,no occurrence,True,False,26,False,2021-05-28T15:32:41+02:00,male,4,True,0
+3fii8qwq01,60.0,Yes,Healthy,University,21,no occurrence,True,False,27,False,2021-07-06T18:35:34+02:00,female,1,True,0
+3fii9bdl01,79.0,Yes,Healthy,University,16,PD,True,False,26,False,2021-08-03T15:45:41+02:00,male,2,False,0
+3fii9g3t01,70.0,Yes,Healthy,University,22,no occurrence,True,False,28,False,2021-07-06T18:00:22+02:00,male,2,True,0
+3fii9idu01,53.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-06-09T15:41:16+02:00,male,0,True,0
+3fiiatoy01,58.0,Yes,Healthy,Primary,9,no occurrence,True,False,26,False,2021-06-13T14:57:48+02:00,female,7,True,0
+3fiibkas01,61.0,Yes,Healthy,Secondary,16,no occurrence,True,False,28,False,2021-07-12T15:34:18+02:00,female,1,True,0
+3fiici7j01,69.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-06-17T16:21:28+02:00,female,3,True,0
+3fiid7so01,68.0,No,Healthy,University,17,no occurrence,True,False,27,False,2021-09-07T16:30:22+02:00,male,12,True,0
+3fiidf2h01,58.0,Yes,Healthy,Secondary,13,AD,True,False,27,False,2021-07-07T14:36:15+02:00,male,1,True,0
+3fiigiv401,52.0,Yes,Healthy,Secondary,15,no occurrence,True,False,26,False,2021-05-25T14:56:53+02:00,female,5,True,0
+3fiih7rp01,57.0,Yes,Healthy,Secondary,13,PD,True,False,29,False,2021-07-06T18:46:38+02:00,female,6,True,0
+3fiihmoe01,64.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-06-28T18:02:16+02:00,female,4,True,0
+3fiihoqg01,50.0,Yes,Healthy,Secondary,15,AD,True,False,27,False,2021-06-01T19:14:16+02:00,female,2,True,0
+3fiihzgd01,57.0,Yes,Healthy,Secondary,13,AD,True,False,26,False,2021-06-14T15:39:23+02:00,female,0,True,0
+3fiij80w01,68.0,Yes,Healthy,Secondary,12,AD,True,False,28,False,2021-07-05T13:27:48+02:00,male,3,True,0
+3fiijqbo01,70.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-06-17T17:00:08+02:00,male,4,True,0
+3fiijqud01,57.0,Yes,Healthy,Secondary,12,AD,True,False,26,False,2021-06-05T15:03:02+02:00,male,0,True,0
+3fiik13w01,60.0,Yes,Healthy,University,18,no occurrence,True,False,30,False,2021-05-13T19:41:04+02:00,female,4,True,0
+3fiilo7801,54.0,Yes,Healthy,Secondary,11,no occurrence,True,False,30,False,2021-06-16T09:30:41+02:00,female,4,True,0
+3fiimnt701,73.0,Yes,Healthy,University,21,no occurrence,True,False,27,False,2021-09-07T16:59:37+02:00,male,1,True,0
+3fiipeeh01,63.0,Yes,Healthy,Secondary,17,AD,True,False,27,False,2021-05-13T20:37:46+02:00,male,6,True,0
+3fiipjvp01,64.0,Yes,Healthy,Secondary,15,no occurrence,True,False,29,False,2021-07-05T15:45:40+02:00,male,7,True,0
+3fiirl9p01,63.0,Yes,Healthy,Secondary,13,PD,True,False,26,False,2021-06-16T15:02:01+02:00,female,5,True,0
+3fiis1jl01,52.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,False,2021-06-30T17:07:46+02:00,female,5,True,0
+3fiishpy01,58.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,False,2021-05-25T14:06:00+02:00,female,0,False,0
+3fiiue3h01,63.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-07-19T14:33:06+02:00,female,7,True,0
+3fiiv0al01,78.0,Yes,Healthy,University,15,no occurrence,True,False,29,False,2021-08-03T15:07:51+02:00,female,2,True,0
+3fiiv7pm01,57.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,False,2021-06-17T17:48:21+02:00,male,4,True,0
+3fiivz9q01,54.0,Yes,Healthy,University,20,AD,True,False,28,False,2021-06-16T17:45:19+02:00,female,4,True,0
+3fiiwbsc01,59.0,Yes,Healthy,University,16,no occurrence,True,False,28,False,2021-06-24T15:28:05+02:00,female,3,True,0
+3fiiwweo01,53.0,Yes,Healthy,Secondary,10,no occurrence,True,False,27,False,2021-06-13T15:40:37+02:00,female,9,True,0
+3fiix2wp01,79.0,Yes,Healthy,Secondary,11,no occurrence,True,False,26,False,2021-05-28T16:13:50+02:00,male,0,True,0
+3fiixsgx01,58.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-07-05T17:17:31+02:00,female,0,True,0
+3fiiz6ku01,53.0,Yes,Healthy,University,20,no occurrence,True,False,27,False,2021-06-21T17:08:10+02:00,female,4,True,0
+3fiizw7101,70.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-06-01T16:00:39+02:00,female,0,True,0
+3fiizw8v01,52.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-06-17T18:31:49+02:00,female,1,True,0
+611x3rkh01,50.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-12-17T13:31:07+01:00,female,0,True,0
+611x60g701,47.0,Yes,Healthy,Secondary,12,no occurrence,True,True,28,False,2021-08-07T13:37:21+02:00,male,0,True,0
+611x7ghm01,50.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-06-23T19:10:54+02:00,male,1,True,0
+611x7yc901,49.0,Yes,Healthy,Secondary,12,no occurrence,True,True,30,False,2021-12-01T17:37:19+01:00,female,0,True,0
+611x85et01,37.0,Yes,Healthy,University,17,no occurrence,True,True,28,True,2021-12-14T18:33:27+01:00,female,0,True,0
+611xa4t401,47.0,Yes,Healthy,University,17,no occurrence,True,True,29,False,2021-12-14T13:30:28+01:00,male,1,True,0
+611xb41d01,51.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-12-17T18:36:37+01:00,female,0,True,0
+611xekqd01,48.0,Yes,Healthy,University,17,no occurrence,True,True,26,False,2021-12-14T13:30:20+01:00,female,1,True,0
+611xgey701,54.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,16,no occurrence,True,False,27,False,2021-12-01T17:56:46+01:00,male,0,True,0
+611xlk0301,48.0,Yes,Healthy,Secondary,12,no occurrence,True,True,27,False,2021-08-07T12:47:23+02:00,female,0,False,0
+611xofwl01,50.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-06-29T17:24:09+02:00,female,0,False,0
+611xpfbe01,50.0,Yes,Healthy,University,16,no occurrence,True,False,29,True,2021-12-04T15:12:51+01:00,female,0,False,0
+611xpmv701,70.0,Yes,Healthy,University,16,no occurrence,True,False,26,False,2021-12-11T15:57:53+01:00,female,0,True,0
+611xqj2u01,44.0,Yes,Healthy,University,17,no occurrence,True,False,27,True,2021-12-14T18:33:39+01:00,male,2,True,0
+611xtpxm01,59.0,Yes,Healthy,Secondary,15,no occurrence,True,False,28,False,2021-12-03T15:31:02+01:00,female,0,True,0
+611xx2c001,71.0,Yes,Healthy,Secondary,12,ADPD,True,False,26,False,2021-06-24T17:17:40+02:00,female,4,False,0
+611xy9eb01,48.0,Yes,Healthy,University,19,no occurrence,True,True,26,True,2021-12-04T15:43:19+01:00,male,1,True,0
+611xyudd01,52.0,Yes,Healthy,University,17,no occurrence,True,False,30,False,2021-07-28T13:44:44+02:00,male,0,True,0
+611xzu1301,50.0,Yes,Healthy,University,18,no occurrence,True,False,29,False,2021-11-30T18:47:45+01:00,female,1,True,0
+665u04c701,74.0,Yes,Healthy,Secondary,17,PD,True,False,29,False,2021-07-01T11:07:24+02:00,female,1,False,0
+665u17q201,62.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,False,2021-03-03T15:07:15+01:00,male,1,True,0
+665u2txj01,65.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,False,30,True,2021-03-04T14:45:29+01:00,female,2,True,0
+665u2z6601,76.0,Yes,Healthy,Secondary,12,AD,True,False,27,True,2021-03-04T17:32:50+01:00,female,0,True,0
+665u45lj01,74.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2021-09-27T15:07:47+02:00,female,0,True,0
+665u7o7301,55.0,Yes,Healthy,University,17,AD,True,False,28,False,2021-05-12T15:05:28+02:00,male,0,True,0
+665u7qyz01,76.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2021-07-27T14:11:32+02:00,female,1,False,0
+665u809001,64.0,Yes,Healthy,University,20,no occurrence,True,False,30,True,2021-07-22T15:05:35+02:00,female,1,True,0
+665ua2q001,67.0,Yes,Healthy,Secondary,12,AD,True,False,29,False,2021-05-19T11:07:28+02:00,male,4,False,0
+665uad3m01,60.0,No,Healthy,Secondary,14,no occurrence,True,False,29,False,2021-03-10T18:58:29+01:00,male,3,True,0
+665uap5901,51.0,No,Healthy,University,17,AD,True,False,30,False,2021-09-27T16:22:15+02:00,male,1,True,0
+665ub82j01,64.0,Yes,Healthy,Primary,12,no occurrence,True,False,27,False,2021-03-05T16:15:56+01:00,male,0,True,0
+665ubice01,55.0,No,Healthy,Secondary,14,no occurrence,True,False,26,False,2021-07-01T16:06:27+02:00,female,2,False,0
+665uc25901,53.0,Yes,Healthy,Secondary,13,AD,True,False,28,False,2021-07-01T17:54:30+02:00,female,3,False,0
+665uckwp01,56.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,False,2021-07-01T09:13:50+02:00,male,3,False,0
+665ucwpp01,74.0,Yes,Healthy,University,19,no occurrence,True,False,27,True,2021-07-28T13:24:49+02:00,female,1,True,0
+665udebf01,65.0,Yes,Healthy,University,18,AD,True,False,29,True,2021-07-21T15:28:02+02:00,female,5,True,0
+665ue89t01,74.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2021-07-20T14:04:17+02:00,female,0,True,0
+665ueksc01,72.0,Yes,Healthy,Secondary,16,no occurrence,True,False,29,False,2021-07-01T09:55:55+02:00,female,0,False,0
+665ufv3u01,57.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,False,2021-05-17T18:08:12+02:00,female,0,True,0
+665ugmpn01,54.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,True,2021-03-10T16:08:16+01:00,female,0,True,0
+665uhig401,67.0,Yes,Healthy,University,21,no occurrence,True,False,29,False,2021-07-15T13:49:35+02:00,female,1,True,0
+665ui3vl01,65.0,Yes,Healthy,Secondary,15,no occurrence,True,False,29,False,2021-07-01T13:15:15+02:00,female,3,True,0
+665ui7xb01,78.0,Yes,Healthy,University,19,no occurrence,True,False,28,True,2021-07-27T15:04:58+02:00,female,2,True,0
+665ukcq201,69.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2021-07-26T13:06:28+02:00,female,2,False,0
+665ukdxf01,57.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-07-01T17:01:20+02:00,female,0,True,0
+665umhn401,61.0,Yes,Healthy,Secondary,11,no occurrence,True,False,29,False,2021-05-19T10:44:43+02:00,female,3,False,0
+665umjha01,69.0,Yes,Healthy,Primary,9,no occurrence,True,False,30,False,2021-05-17T10:49:14+02:00,male,1,True,0
+665undn501,55.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2021-03-04T15:38:14+01:00,female,0,True,0
+665up78h01,83.0,Yes,Healthy,University,20,no occurrence,True,False,26,True,2021-07-01T08:21:30+02:00,male,3,True,0
+665upwxs01,59.0,Yes,Healthy,Secondary,15,no occurrence,True,False,30,False,2021-03-10T18:18:03+01:00,female,0,True,0
+665uqan401,70.0,Yes,Healthy,University,20,no occurrence,True,False,30,False,2021-07-21T13:13:52+02:00,female,4,True,0
+665ur02801,65.0,Yes,Healthy,University,22,no occurrence,True,False,28,True,2021-07-21T14:14:36+02:00,female,2,True,0
+665ur5v901,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-05-17T10:32:12+02:00,female,0,True,0
+665urpq401,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,30,False,2021-07-01T14:02:40+02:00,female,5,True,0
+665us10401,65.0,Yes,Healthy,University,20,no occurrence,True,False,29,False,2021-07-22T13:18:55+02:00,female,3,True,0
+665uty3801,51.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,30,False,2021-02-28T16:14:40+01:00,female,0,True,0
+665uvvl201,59.0,Yes,Healthy,Secondary,11,PD,True,False,26,False,2021-03-02T16:30:18+01:00,female,0,True,0
+665uwnt901,65.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,False,2021-07-01T15:13:26+02:00,female,3,True,0
+665ux4yk01,57.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-05-18T19:36:43+02:00,female,0,True,0
+665uy18b01,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-03-07T17:59:16+01:00,female,1,True,0
+665uy46x01,62.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,False,2021-03-03T16:07:50+01:00,female,1,True,0
+665uyzi901,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,14,no occurrence,True,False,28,False,2021-05-17T18:31:29+02:00,male,0,True,0
+665uz7ws01,55.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-10-09T11:23:34+02:00,female,0,True,0
+alwk77p701,70.0,No,Parkinson,Secondary,14,no occurrence,True,False,25,True,2023-03-07T09:00:47+01:00,male,0,True,1
+b2yubczy01,54.0,Yes,Healthy,Secondary,16,no occurrence,True,False,27,True,2021-11-01T12:17:12+01:00,male,0,True,0
+b2yuhnvl01,71.0,Yes,Healthy,University,16,no occurrence,True,False,26,True,2021-11-02T15:26:27+01:00,male,1,True,0
+b2yumwyv01,59.0,Yes,Healthy,Secondary,14,no occurrence,True,False,28,True,2021-10-29T16:42:17+02:00,female,3,True,0
+b2yupuh601,64.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2021-12-02T16:04:43+01:00,male,9,False,0
+b2yuto4l01,58.0,Yes,Healthy,Secondary,13,AD,True,False,28,True,2021-12-13T10:52:11+01:00,male,7,True,0
+b2yux3m001,66.0,No,Healthy,University,18,no occurrence,True,False,27,True,2021-12-21T11:30:46+01:00,male,2,True,0
+c8ij11da01,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-10-14T17:47:58+02:00,male,5,True,0
+c8ij26xr01,61.0,Yes,Healthy,University,18,PD,True,False,28,True,2022-09-30T14:50:03+02:00,female,4,True,0
+c8ij5jxg01,80.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-10-23T16:53:11+02:00,female,1,True,0
+c8ij7b8h01,66.0,No,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-10-10T19:36:14+02:00,male,1,True,0
+c8ij8z4w01,55.0,Yes,Healthy,Secondary,11,no occurrence,True,False,26,True,2022-11-10T19:32:56+01:00,female,2,True,0
+c8ijb8sd01,61.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,True,2022-10-04T18:02:05+02:00,female,3,True,0
+c8ijbwo401,61.0,Yes,Healthy,Secondary,12,AD,True,False,29,True,2022-10-14T17:18:07+02:00,female,5,True,0
+c8ijdcom01,57.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-11-06T11:51:38+01:00,female,0,True,0
+c8ijekat01,56.0,Yes,Healthy,Secondary,14,PD,True,False,28,True,2022-09-30T16:04:01+02:00,female,7,True,0
+c8ijf5eq01,57.0,Yes,Healthy,Secondary,13,AD,True,False,26,True,2022-10-22T15:09:00+02:00,female,2,True,0
+c8ijgydn01,56.0,Yes,Healthy,Secondary,13,PD,True,False,26,True,2022-10-20T16:08:55+02:00,female,12,True,0
+c8ijgzmf01,57.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-09-23T12:25:19+02:00,female,2,True,0
+c8ijhkak01,73.0,Yes,Healthy,University,19,no occurrence,True,False,26,True,2022-09-30T15:25:04+02:00,male,1,True,0
+c8ijj47w01,55.0,Yes,Healthy,University,19,no occurrence,True,False,26,True,2022-09-26T11:54:14+02:00,female,2,True,0
+c8ijjxhz01,65.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,True,2022-11-13T17:51:48+01:00,male,2,True,0
+c8ijlk2r01,84.0,Yes,Healthy,Primary,5,no occurrence,True,False,27,True,2022-10-25T14:44:49+02:00,female,2,True,0
+c8ijndh201,64.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-10-23T18:33:23+02:00,male,1,True,0
+c8ijojqq01,65.0,Yes,Healthy,Primary,11,no occurrence,True,False,26,True,2022-11-07T16:56:13+01:00,female,0,True,0
+c8ijp80501,55.0,Yes,Healthy,Secondary,12,PD,True,False,28,True,2022-09-23T18:24:50+02:00,male,0,True,0
+c8ijv96y01,58.0,Yes,Healthy,Secondary,11,no occurrence,True,False,28,True,2022-11-10T18:14:52+01:00,male,0,True,0
+c8ijvbip01,57.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-10-27T15:59:34+02:00,female,3,True,0
+c8ijvj5q01,61.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-10-14T16:22:29+02:00,female,2,True,0
+c8ijw6wy01,68.0,Yes,Healthy,University,16,no occurrence,True,False,26,True,2022-10-26T16:21:52+02:00,female,3,True,0
+c8ijxth101,61.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,True,2022-10-24T16:07:26+02:00,female,2,True,0
+c8ijy50001,56.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,True,2022-10-13T16:39:46+02:00,male,7,True,0
+c8ijynzy01,56.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-09-29T19:40:04+02:00,female,0,True,0
+c8ijzbj501,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-10-13T17:49:26+02:00,female,4,True,0
+cmvp40wa01,67.0,Yes,Parkinson,University,17,no occurrence,True,False,24,False,2021-11-18T12:38:04+01:00,male,1,True,1
+cmvpe1mo01,66.0,Yes,Parkinson,University,17,PD,True,False,29,False,2021-11-29T10:49:57+01:00,female,4,True,1
+cmvpy4ht01,76.0,Yes,Parkinson,University,17,no occurrence,True,False,26,False,2021-11-15T09:25:49+01:00,male,7,True,1
+d1aj0qtu01,61.0,Yes,Healthy,University,21,no occurrence,True,False,28,True,2021-09-02T14:27:56+02:00,male,0,True,0
+d1aj1gcd01,61.0,Yes,Healthy,Secondary,14,no occurrence,True,False,29,True,2021-05-15T14:57:03+02:00,female,0,False,0
+d1aj26ft01,68.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-05-15T17:38:13+02:00,female,3,False,0
+d1aj3td201,63.0,Yes,Healthy,University,18,no occurrence,True,False,30,True,2021-09-16T12:30:39+02:00,female,4,True,0
+d1aj5bfq01,54.0,Yes,Healthy,Secondary,14,no occurrence,True,False,29,True,2021-07-25T15:18:57+02:00,female,2,True,0
+d1aj7oyo01,56.0,Yes,Parkinson,University,16,PD,True,False,27,True,2021-09-02T11:09:37+02:00,male,2,True,1
+d1aj9s0h01,55.0,Yes,Parkinson,University,17,no occurrence,True,False,27,True,2021-09-16T09:22:21+02:00,male,0,True,1
+d1ajb2sv01,65.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2021-07-14T11:17:22+02:00,male,4,True,0
+d1ajb8zb01,66.0,Yes,Parkinson,Secondary,13,PD,True,False,24,True,2021-09-02T12:11:57+02:00,female,1,True,1
+d1ajb96d01,51.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-05-19T10:32:44+02:00,male,5,True,0
+d1ajcgjs01,65.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,12,PD,True,False,26,False,2021-09-16T14:16:20+02:00,male,0,True,1
+d1ajcif001,51.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-08-03T11:40:32+02:00,male,2,True,0
+d1aje9zz01,56.0,No,Healthy,University,17,PD,True,False,28,False,2021-07-22T13:56:35+02:00,female,4,True,0
+d1ajet8o01,64.0,Yes,Healthy,University,18,no occurrence,True,False,27,True,2021-07-29T13:08:03+02:00,female,4,True,0
+d1ajfp6601,72.0,Yes,Healthy,University,17,no occurrence,True,False,29,False,2021-08-05T09:24:38+02:00,female,1,True,0
+d1ajgoxg01,63.0,Yes,Healthy,University,22,no occurrence,True,False,28,False,2021-09-16T13:12:58+02:00,male,0,True,0
+d1ajkbd001,69.0,Yes,Healthy,University,16,no occurrence,True,False,28,True,2021-09-02T10:25:50+02:00,female,5,True,0
+d1ajlrcg01,67.0,Yes,Healthy,University,18,no occurrence,True,False,27,False,2021-09-02T09:16:52+02:00,female,3,True,0
+d1ajmse201,74.0,Yes,Healthy,Secondary,14,no occurrence,True,False,26,True,2021-08-24T12:19:19+02:00,female,4,True,0
+d1ajq3lr01,72.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-09-09T09:27:32+02:00,female,17,True,0
+d1ajq6zp01,63.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-05-18T09:17:17+02:00,female,2,True,0
+d1ajq7jd01,69.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2021-07-14T14:53:40+02:00,female,3,True,0
+d1ajqoey01,61.0,Yes,Healthy,University,18,no occurrence,True,False,27,True,2021-09-02T14:26:04+02:00,female,13,True,0
+d1ajqr4p01,61.0,Yes,Parkinson,University,17,no occurrence,True,False,28,False,2021-09-09T10:19:53+02:00,male,0,True,1
+d1ajrl0b01,64.0,No,Parkinson,Secondary,13,no occurrence,True,False,22,False,2021-09-23T11:46:16+02:00,female,10,True,1
+d1ajs0ks01,75.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,False,28,False,2021-07-22T09:32:13+02:00,female,1,True,0
+d1ajsr9m01,64.0,Yes,Healthy,University,18,no occurrence,True,False,28,False,2021-07-15T11:38:42+02:00,female,1,True,0
+d1ajtd0j01,58.0,Yes,Healthy,Secondary,13,ADPD,True,False,29,False,2021-07-14T13:44:34+02:00,female,12,True,0
+d1ajud5o01,53.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,False,2021-05-18T10:30:37+02:00,female,5,True,0
+d1ajyqc001,71.0,Yes,Healthy,University,20,no occurrence,True,False,30,False,2021-08-05T10:33:47+02:00,female,1,True,0
+d1ajzoi701,56.0,Yes,Parkinson,University,18,no occurrence,True,False,23,False,2021-09-16T10:38:10+02:00,female,2,True,1
+dvd52wkv01,46.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,17,PD,True,True,27,False,2021-05-26T12:03:30+02:00,male,1,True,1
+dvd541jj01,65.0,Yes,Parkinson,Secondary,14,no occurrence,True,False,28,False,2021-10-20T12:23:36+02:00,female,5,True,1
+dvd58ghy01,69.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,24,False,2021-05-12T12:35:35+02:00,female,5,True,1
+dvd59v4h01,51.0,Yes,Parkinson,University,16,no occurrence,True,False,28,False,2021-04-21T12:25:46+02:00,female,3,True,1
+dvd5daaj01,67.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,27,False,2022-01-19T10:25:00+01:00,female,3,True,1
+dvd5djwv01,79.0,Yes,Parkinson,Secondary,13,PD,True,True,21,False,2021-10-08T09:16:30+02:00,female,5,True,1
+dvd5e6tt01,66.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,13,no occurrence,True,False,27,False,2021-12-15T11:49:37+01:00,male,3,True,1
+dvd5ebxo01,46.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,12,no occurrence,True,True,24,False,2021-05-26T10:10:15+02:00,male,4,True,1
+dvd5f7ex01,62.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,28,False,2021-05-12T13:32:34+02:00,male,1,True,1
+dvd5lqsp01,64.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,23,PD,True,False,27,False,2021-10-13T13:33:04+02:00,male,0,True,1
+dvd5mg2y01,74.0,No,Parkinson,Secondary,13,no occurrence,True,False,27,False,2021-09-22T11:54:01+02:00,female,3,True,1
+dvd5nd6y01,79.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,26,False,2021-05-05T12:51:58+02:00,male,5,True,1
+dvd5noa501,60.0,Yes,Parkinson,Secondary,15,no occurrence,True,False,26,False,2021-11-03T08:52:31+01:00,male,5,True,1
+dvd5o6sa01,68.0,No,Parkinson,University,22,no occurrence,True,False,27,False,2021-10-06T10:59:33+02:00,male,9,True,1
+dvd5pxs301,66.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,29,False,2021-10-08T10:44:30+02:00,female,5,True,1
+dvd5qkc301,63.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,14,no occurrence,True,False,26,False,2021-11-03T11:40:42+01:00,male,3,True,1
+dvd5qsbk01,49.0,Yes,Parkinson,Secondary,12,no occurrence,True,True,29,False,2021-04-14T10:36:11+02:00,female,7,True,1
+dvd5rbrz01,64.0,No,Parkinson,University,18,no occurrence,True,True,25,False,2021-09-22T12:31:29+02:00,male,4,True,1
+dvd5rwer01,56.0,Yes,Parkinson,Secondary,13,PD,True,False,26,False,2021-10-13T11:44:13+02:00,male,7,True,1
+dvd5xhng01,70.0,Yes,Parkinson,University,19,no occurrence,True,False,26,False,2021-04-14T13:22:01+02:00,male,7,True,1
+dvd5zidf01,66.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,22,False,2021-10-01T11:48:54+02:00,male,4,True,1
+fgl93kb701,81.0,Yes,Healthy,Secondary,12,PD,True,False,30,True,2022-03-11T10:57:35+01:00,female,1,True,0
+fgl94fto01,52.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,False,29,True,2021-11-30T21:27:26+01:00,female,3,True,0
+fgl94irf01,61.0,Yes,Healthy,University,16,no occurrence,True,False,27,True,2022-01-13T15:03:40+01:00,female,7,True,0
+fgl95y1u01,55.0,Yes,Healthy,Secondary,15,no occurrence,True,False,27,True,2022-04-01T09:45:28+02:00,female,1,True,0
+fgl9e0yp01,85.0,No,Healthy,Secondary,13,AD,True,False,26,True,2022-03-11T10:11:47+01:00,male,0,True,0
+fgl9e8a301,70.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-06-17T13:22:10+02:00,female,0,True,0
+fgl9egv501,52.0,Yes,Healthy,University,16,no occurrence,True,False,27,True,2022-02-06T14:46:36+01:00,female,6,True,0
+fgl9fz7501,83.0,Yes,Parkinson,Secondary,12,PD,True,False,24,True,2022-03-11T12:50:28+01:00,female,0,True,1
+fgl9gk2y01,58.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2022-04-01T13:31:52+02:00,female,0,True,0
+fgl9h5tc01,66.0,Yes,Healthy,Secondary,15,no occurrence,True,False,27,True,2021-11-13T11:49:16+01:00,male,5,True,0
+fgl9ha4l01,90.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,True,2022-03-11T11:24:32+01:00,male,4,True,0
+fgl9ifkt01,81.0,No,Healthy,Secondary,12,no occurrence,True,True,28,True,2022-03-25T09:54:52+01:00,female,0,True,0
+fgl9k4a801,64.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-01-13T15:37:40+01:00,female,3,True,0
+fgl9lceg01,72.0,No,Healthy,Secondary,11,no occurrence,True,False,28,True,2022-05-20T07:33:41+02:00,female,1,True,0
+fgl9tv7f01,81.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,True,27,True,2022-03-11T09:45:46+01:00,female,3,True,0
+fgl9uv6x01,66.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,26,True,2022-02-07T13:46:28+01:00,female,6,True,0
+fgl9vq0f01,80.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-01-23T12:26:30+01:00,female,4,True,0
+fgl9wupi01,86.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,11,no occurrence,True,False,27,True,2022-03-11T10:32:39+01:00,female,7,True,0
+fgl9xcdh01,57.0,Yes,Healthy,Secondary,14,no occurrence,True,False,28,True,2022-01-23T17:50:37+01:00,male,2,True,0
+fgl9yinw01,53.0,Yes,Healthy,Secondary,15,no occurrence,True,False,27,True,2022-04-01T14:15:16+02:00,female,3,True,0
+fgl9zpqq01,80.0,Yes,Healthy,University,16,AD,True,False,27,True,2022-03-11T09:19:30+01:00,female,3,True,0
+frvb1vnw01,56.0,Yes,Healthy,University,16,AD,True,False,28,True,2023-01-18T13:49:34+01:00,female,5,True,0
+frvb2bn101,68.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-11-18T13:47:47+01:00,female,0,True,0
+frvb2pli01,61.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-08-17T17:42:45+02:00,female,9,True,0
+frvb2z5r01,68.0,Yes,Healthy,University,18,no occurrence,True,False,26,True,2022-10-26T12:55:30+02:00,female,5,True,0
+frvb3fyq01,53.0,No,Healthy,University,17,AD,True,False,27,True,2022-09-06T14:09:58+02:00,female,1,True,0
+frvb3t4501,63.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,True,2023-02-21T11:38:17+01:00,female,0,True,0
+frvb3x4p01,55.0,Yes,Healthy,Secondary,12,ADPD,True,False,26,True,2022-08-11T15:22:16+02:00,female,2,True,0
+frvb4esm01,57.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-11-30T14:37:45+01:00,male,3,True,0
+frvb4nij01,72.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-11-08T12:23:13+01:00,male,6,True,0
+frvb5ewj01,62.0,Yes,Healthy,University,17,AD,True,False,28,True,2022-08-22T12:01:14+02:00,female,5,True,0
+frvb5pmg01,71.0,Yes,Healthy,University,18,AD,True,False,29,True,2022-10-10T13:11:47+02:00,male,0,True,0
+frvb652t01,58.0,Yes,Healthy,Secondary,15,no occurrence,True,False,28,True,2022-10-19T11:16:30+02:00,female,0,True,0
+frvb7esi01,64.0,Yes,Healthy,University,18,no occurrence,True,False,30,True,2022-09-28T13:21:29+02:00,female,3,True,0
+frvb88hg01,55.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,True,2022-08-08T13:04:19+02:00,female,1,True,0
+frvb8j9a01,61.0,Yes,Healthy,University,22,PD,True,False,27,True,2022-10-31T15:24:40+01:00,female,3,True,0
+frvbabci01,70.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2022-12-02T14:18:32+01:00,male,3,True,0
+frvbajpx01,53.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2022-08-10T14:16:54+02:00,female,7,True,0
+frvbaz5801,57.0,Yes,Healthy,University,17,no occurrence,True,False,27,True,2022-11-18T12:04:36+01:00,male,0,True,0
+frvbbw4h01,65.0,Yes,Healthy,Secondary,15,no occurrence,True,False,26,True,2022-12-12T14:15:46+01:00,female,2,True,0
+frvbdfam01,77.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-08-03T13:35:48+02:00,female,0,True,0
+frvbh4h401,58.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2022-08-02T14:02:41+02:00,female,4,True,0
+frvbh74401,61.0,Yes,Healthy,University,19,no occurrence,True,False,29,True,2023-02-21T13:09:09+01:00,female,9,True,0
+frvbhbuw01,77.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-11-18T15:23:13+01:00,female,1,True,0
+frvbhqc701,52.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-10-07T13:02:42+02:00,female,5,True,0
+frvbibex01,76.0,No,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-11-11T08:18:41+01:00,female,5,True,0
+frvbk4zj01,68.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-09-07T13:03:47+02:00,female,0,False,0
+frvbkhwm01,56.0,Yes,Healthy,Secondary,14,no occurrence,True,False,28,True,2022-11-14T08:25:40+01:00,female,2,True,0
+frvbmvw501,66.0,Yes,Healthy,University,18,AD,True,False,27,True,2022-10-25T14:01:59+02:00,female,2,True,0
+frvbni0801,66.0,Yes,Healthy,University,21,no occurrence,True,False,29,True,2022-10-21T14:13:14+02:00,female,0,True,0
+frvbor6301,59.0,Yes,Healthy,Secondary,14,no occurrence,True,False,28,True,2022-10-18T14:21:53+02:00,female,1,True,0
+frvbosl601,67.0,Yes,Healthy,University,19,no occurrence,True,False,28,True,2022-10-21T12:58:49+02:00,male,2,True,0
+frvbqfte01,67.0,Yes,Healthy,University,18,no occurrence,True,False,28,False,2022-11-15T07:36:12+01:00,male,1,True,0
+frvbrbc201,76.0,No,Healthy,Secondary,16,no occurrence,True,False,27,True,2022-09-08T12:11:46+02:00,female,3,True,0
+frvbs0xi01,54.0,No,Healthy,University,18,no occurrence,True,False,30,True,2022-11-16T14:31:18+01:00,female,2,True,0
+frvbsx6401,64.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2022-09-07T09:42:26+02:00,male,1,True,0
+frvbti0j01,59.0,Yes,Healthy,Secondary,14,ADPD,True,False,29,True,2023-02-21T12:31:41+01:00,female,4,True,0
+frvbtmnt01,66.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2022-09-26T15:35:33+02:00,female,2,True,0
+frvbu7hz01,70.0,Yes,Healthy,Secondary,15,no occurrence,True,False,27,True,2022-11-21T14:52:10+01:00,male,1,True,0
+frvbusxb01,67.0,No,Healthy,Secondary,15,no occurrence,True,False,27,True,2022-10-19T15:04:49+02:00,female,0,True,0
+frvbv9xv01,64.0,No,Healthy,Secondary,14,AD,True,False,29,True,2022-09-27T13:26:00+02:00,female,5,True,0
+frvbvjr001,58.0,Yes,Healthy,University,7,no occurrence,True,False,29,True,2022-08-19T13:48:08+02:00,female,3,True,0
+frvbxo0m01,61.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,False,28,True,2023-02-21T13:57:09+01:00,female,7,True,0
+frvbz99i01,69.0,Yes,Healthy,University,24,AD,True,False,29,True,2022-09-22T15:08:57+02:00,female,0,True,0
+frvbzcu701,69.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-10-31T13:16:18+01:00,female,5,True,0
+gautighp01,57.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,True,2022-12-12T07:55:14+01:00,female,7,True,0
+gautrihs01,80.0,Yes,Parkinson,Primary,8,no occurrence,True,False,25,True,2023-02-17T12:37:17+01:00,female,9,True,1
+i4rt0n2801,83.0,Yes,Healthy,Secondary,11,no occurrence,True,False,30,True,2022-11-04T08:54:55+01:00,female,0,True,0
+i4rtha9q01,66.0,Yes,Healthy,University,18,no occurrence,True,False,30,True,2022-12-17T10:13:22+01:00,male,4,True,0
+i4rtlbrs01,89.0,No,Parkinson,Secondary,13,no occurrence,True,False,20,True,2023-03-03T13:32:17+01:00,female,7,True,1
+i4rtqp5601,71.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,True,2022-10-24T14:32:03+02:00,female,2,True,0
+i4rtto5o01,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-12-17T10:54:31+01:00,female,5,True,0
+i4rttuse01,91.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,18,no occurrence,True,False,20,True,2023-03-03T08:42:53+01:00,male,1,True,1
+ji6q834j01,48.0,Yes,Healthy,University,15,no occurrence,True,True,29,True,2021-11-11T15:12:28+01:00,female,1,True,0
+ji6qg8oe01,68.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2021-12-06T14:14:01+01:00,female,5,True,0
+ji6qhwvn01,68.0,Yes,Healthy,Secondary,15,no occurrence,True,False,26,True,2021-12-06T14:12:15+01:00,male,3,True,0
+ji6qnia901,53.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,True,2021-12-13T12:58:22+01:00,male,2,True,0
+ji6qr0ip01,66.0,Yes,Healthy,Secondary,12,AD,True,False,28,True,2021-12-10T12:01:32+01:00,female,2,True,0
+kixj040g01,64.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-08-16T10:00:23+02:00,female,1,True,0
+kixj06oz01,57.0,Yes,Healthy,University,16,no occurrence,True,False,29,True,2021-06-03T15:46:01+02:00,female,1,True,0
+kixj0sc401,64.0,Yes,Healthy,University,18,no occurrence,True,False,27,True,2021-09-02T12:12:48+02:00,female,1,True,0
+kixj1huf01,62.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,20,no occurrence,True,False,29,True,2022-05-27T09:30:41+02:00,male,0,True,1
+kixj1jpf01,75.0,Yes,Healthy,University,21,AD,True,False,29,True,2021-08-26T09:04:02+02:00,female,0,True,0
+kixj1oxp01,63.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2021-11-02T10:02:11+01:00,male,0,True,0
+kixj1qqf01,65.0,Yes,Healthy,University,24,no occurrence,True,False,30,False,2021-08-19T10:04:59+02:00,female,1,True,0
+kixj1r4y01,63.0,Yes,Healthy,University,19,no occurrence,True,False,28,True,2021-09-20T10:05:29+02:00,male,2,True,0
+kixj21qr01,68.0,No,Healthy,Secondary,14,PD,True,False,29,True,2022-02-03T08:54:47+01:00,female,0,True,0
+kixj26hr01,34.0,Yes,Healthy,University,17,no occurrence,True,True,30,False,2021-03-29T11:10:12+02:00,male,1,True,0
+kixj26su01,62.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2021-06-21T15:04:47+02:00,female,2,False,0
+kixj2bxn01,63.0,No,Healthy,Secondary,13,ADPD,True,False,29,False,2021-04-27T08:43:36+02:00,female,7,True,0
+kixj2uab01,65.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,True,2021-08-19T13:12:25+02:00,female,0,True,0
+kixj30wn01,59.0,Yes,Healthy,University,18,no occurrence,True,False,30,False,2021-05-31T12:41:58+02:00,female,4,False,0
+kixj39zz01,67.0,Yes,Healthy,Secondary,13,AD,True,False,29,True,2021-06-08T11:36:14+02:00,female,7,True,0
+kixj3ngm01,41.0,Yes,Healthy,University,18,AD,True,True,28,True,2021-03-23T13:10:25+01:00,male,4,True,0
+kixj3qe201,56.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-04-28T14:35:13+02:00,female,11,True,0
+kixj3xg701,76.0,Yes,Healthy,University,19,no occurrence,True,False,30,True,2021-06-08T13:33:43+02:00,female,2,True,0
+kixj4fcf01,68.0,Yes,Healthy,University,17,AD,True,False,28,False,2021-05-28T09:10:40+02:00,female,0,True,0
+kixj4fl801,63.0,Yes,Healthy,University,18,no occurrence,True,False,26,True,2021-11-04T10:26:35+01:00,female,5,True,0
+kixj4qv801,57.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,False,2021-07-01T15:58:46+02:00,male,2,True,0
+kixj4s0401,53.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,16,AD,True,False,28,True,2022-01-20T08:58:32+01:00,female,3,True,0
+kixj4uuj01,72.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,20,no occurrence,True,False,28,True,2021-10-19T10:55:48+02:00,female,1,True,0
+kixj4y1301,59.0,Yes,Healthy,University,17,no occurrence,True,False,30,True,2021-04-27T19:42:16+02:00,female,4,False,0
+kixj4z5c01,72.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2021-05-25T14:54:54+02:00,female,3,True,0
+kixj54o901,73.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-06-23T08:50:45+02:00,female,16,True,0
+kixj56vy01,71.0,No,Healthy,University,21,no occurrence,True,False,27,True,2022-06-13T09:50:04+02:00,male,4,True,0
+kixj5g8601,65.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,18,PD,True,False,27,True,2021-08-31T12:05:15+02:00,female,1,True,0
+kixj5taa01,73.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2022-04-14T10:10:59+02:00,male,8,True,0
+kixj5wrh01,63.0,No,Healthy,University,18,PD,True,False,28,True,2021-09-14T12:01:18+02:00,female,0,True,0
+kixj639201,72.0,Yes,Healthy,Secondary,12,AD,True,True,26,False,2021-03-15T09:23:11+01:00,male,5,True,0
+kixj69ft01,69.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,28,True,2022-06-01T13:58:20+02:00,female,0,True,0
+kixj6akt01,68.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-01-11T10:59:56+01:00,female,1,True,0
+kixj6ksn01,76.0,Yes,Healthy,University,18,AD,True,True,26,False,2021-06-07T10:13:59+02:00,female,2,True,0
+kixj6yvh01,64.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-02-07T16:00:51+01:00,female,1,True,0
+kixj79ii01,71.0,Yes,Healthy,Secondary,14,no occurrence,True,False,26,True,2021-06-10T15:09:58+02:00,female,3,True,0
+kixj7arl01,55.0,Yes,Healthy,University,16,AD,True,False,27,True,2021-12-14T11:39:40+01:00,female,4,True,0
+kixj7f3p01,64.0,Yes,Healthy,University,18,no occurrence,True,False,26,True,2021-10-26T15:08:05+02:00,male,6,True,0
+kixj7mnc01,70.0,No,Healthy,University,17,no occurrence,True,False,27,True,2021-08-26T13:04:34+02:00,female,1,True,0
+kixj7npk01,60.0,Yes,Healthy,University,25,no occurrence,True,False,28,True,2022-02-10T15:01:41+01:00,female,4,True,0
+kixj7ql101,79.0,Yes,Healthy,Secondary,11,no occurrence,True,False,27,True,2021-07-01T08:58:01+02:00,male,4,True,0
+kixj8tx001,58.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-05-05T12:55:01+02:00,female,1,True,0
+kixj8xho01,39.0,Yes,Healthy,University,18,no occurrence,True,True,30,True,2021-03-22T12:09:50+01:00,female,10,True,0
+kixj8xvy01,53.0,No,Healthy,Secondary,12,no occurrence,True,False,29,True,2021-11-02T08:55:16+01:00,female,0,True,0
+kixj908y01,35.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,True,30,True,2021-03-29T17:18:52+02:00,female,8,True,0
+kixj9asf01,41.0,Yes,Healthy,Secondary,14,no occurrence,True,True,28,True,2021-03-15T13:30:00+01:00,male,6,True,0
+kixj9dxj01,62.0,Yes,Healthy,University,17,no occurrence,True,False,27,True,2021-11-09T09:55:20+01:00,female,2,True,0
+kixj9oiz01,59.0,No,Healthy,University,23,no occurrence,True,False,29,True,2022-02-01T12:34:23+01:00,female,0,True,0
+kixja0w601,93.0,Yes,Healthy,University,19,no occurrence,True,False,27,True,2022-04-06T09:39:12+02:00,female,3,True,0
+kixja35p01,59.0,No,Healthy,University,18,no occurrence,True,False,30,True,2021-03-01T10:05:57+01:00,female,4,True,0
+kixjagrh01,70.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2021-08-26T11:06:06+02:00,female,1,True,0
+kixjata001,63.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,29,True,2022-01-13T10:53:02+01:00,male,0,True,0
+kixjb8r001,20.0,No,Healthy,Secondary,14,no occurrence,True,True,30,True,2021-04-01T10:15:16+02:00,female,4,True,0
+kixjb9l101,51.0,Yes,Healthy,University,16,no occurrence,True,False,29,True,2022-04-19T13:52:23+02:00,female,1,True,0
+kixjbcpo01,82.0,Yes,Healthy,University,18,no occurrence,True,False,30,True,2022-01-18T09:01:18+01:00,female,3,True,0
+kixjbzr001,72.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2021-05-25T14:18:25+02:00,female,5,True,0
+kixjc1v701,56.0,Yes,Healthy,University,16,no occurrence,True,False,28,False,2021-09-13T12:05:24+02:00,female,0,True,0
+kixjc4c801,70.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2021-12-16T08:56:20+01:00,female,0,True,0
+kixjcd8001,63.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2021-12-07T09:59:56+01:00,female,9,True,0
+kixjcg8i01,53.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2021-11-09T09:02:00+01:00,female,2,True,0
+kixjcy7301,74.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,28,True,2021-08-04T15:10:22+02:00,female,7,True,0
+kixjd0bc01,67.0,No,Parkinson,Secondary,14,no occurrence,True,False,22,True,2022-07-07T11:03:05+02:00,male,4,True,1
+kixjddkv01,28.0,No,Healthy,University,16,no occurrence,True,True,30,True,2021-04-07T11:01:51+02:00,female,2,True,0
+kixjdqrt01,67.0,Yes,Healthy,University,21,PD,True,False,29,True,2021-08-19T11:28:23+02:00,female,0,True,0
+kixjds2801,78.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,27,True,2022-06-01T11:04:54+02:00,female,3,True,0
+kixje9cs01,68.0,Yes,Healthy,University,20,no occurrence,True,False,30,True,2021-08-17T09:08:06+02:00,female,1,True,0
+kixjekxq01,55.0,Yes,Healthy,Secondary,16,no occurrence,True,False,30,False,2021-04-07T09:23:55+02:00,female,5,True,0
+kixjem5m01,55.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-09-06T10:07:16+02:00,female,0,True,0
+kixjew4x01,78.0,Yes,Healthy,University,22,no occurrence,True,False,29,True,2022-04-11T09:24:50+02:00,male,4,True,0
+kixjf3cp01,65.0,No,Healthy,Secondary,13,AD,True,False,27,True,2022-06-09T10:00:28+02:00,female,7,True,0
+kixjf8yb01,81.0,Yes,Healthy,University,21,AD,True,False,29,True,2021-12-14T11:00:01+01:00,female,2,True,0
+kixjfgwk01,63.0,Yes,Healthy,University,18,AD,True,False,29,True,2021-12-06T09:59:44+01:00,male,4,True,0
+kixjfqti01,63.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2022-01-18T10:06:12+01:00,female,3,True,0
+kixjg9su01,62.0,Yes,Healthy,Secondary,16,no occurrence,True,False,28,True,2021-11-15T15:00:13+01:00,male,1,True,0
+kixjgbhz01,58.0,Yes,Healthy,University,16,no occurrence,True,False,27,True,2022-05-27T11:31:17+02:00,female,4,True,0
+kixjgyra01,82.0,Yes,Healthy,University,18,no occurrence,True,False,27,True,2021-12-06T12:04:36+01:00,male,-7,True,0
+kixjh4kk01,72.0,Yes,Healthy,Primary,9,no occurrence,True,False,26,True,2022-06-30T11:00:19+02:00,female,0,True,0
+kixjhaan01,68.0,Yes,Healthy,Secondary,15,no occurrence,True,False,30,True,2021-08-16T14:09:39+02:00,female,0,True,0
+kixjhdv701,73.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,28,False,2021-10-18T11:02:47+02:00,female,12,True,0
+kixjhe3q01,75.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2021-08-30T12:47:40+02:00,female,1,True,0
+kixjhfmz01,64.0,Yes,Healthy,University,17,no occurrence,True,False,27,True,2021-08-09T10:05:55+02:00,female,2,True,0
+kixjhpqe01,58.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2021-09-20T09:05:59+02:00,male,0,True,0
+kixjhrs801,75.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,16,no occurrence,True,False,26,True,2022-04-14T10:49:34+02:00,female,8,True,0
+kixjhrtb01,58.0,Yes,Healthy,University,18,no occurrence,True,False,26,True,2021-11-15T13:06:08+01:00,female,2,True,0
+kixjhsnn01,59.0,Yes,Healthy,University,17,no occurrence,True,False,27,False,2021-05-19T12:21:23+02:00,female,4,False,0
+kixjhwp901,43.0,Yes,Healthy,University,17,no occurrence,True,True,29,True,2021-04-08T10:37:22+02:00,female,10,True,0
+kixjir5o01,68.0,Yes,Healthy,University,18,no occurrence,True,False,30,True,2021-10-11T10:01:20+02:00,female,0,True,0
+kixjiryl01,63.0,Yes,Healthy,Secondary,15,no occurrence,True,False,26,True,2022-05-02T10:08:23+02:00,female,4,True,0
+kixjiu7d01,75.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2022-03-31T10:07:55+02:00,female,3,True,0
+kixjiv9601,68.0,Yes,Healthy,University,17,no occurrence,True,False,27,False,2021-10-18T10:14:00+02:00,female,4,True,0
+kixjjfyv01,63.0,Yes,Healthy,Secondary,13,AD,True,False,27,True,2022-05-05T11:00:38+02:00,female,2,True,0
+kixjjlcl01,52.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,14,no occurrence,True,False,30,False,2021-07-01T15:08:35+02:00,female,4,True,0
+kixjjqbi01,65.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2021-11-15T13:40:17+01:00,female,3,True,0
+kixjjt8c01,64.0,Yes,Healthy,Secondary,14,AD,True,False,30,False,2021-09-21T13:05:07+02:00,female,0,True,0
+kixjk1cm01,76.0,No,Healthy,University,17,no occurrence,True,False,28,True,2021-06-21T10:08:12+02:00,female,2,True,0
+kixjk4pi01,73.0,Yes,Healthy,University,16,no occurrence,True,False,26,True,2021-08-31T11:14:17+02:00,female,2,True,0
+kixjk8lb01,63.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-08-16T13:01:27+02:00,female,0,True,0
+kixjkdxi01,42.0,Yes,Healthy,Secondary,13,no occurrence,True,True,28,False,2021-03-02T12:59:03+01:00,female,7,True,0
+kixjklxv01,42.0,Yes,Healthy,University,17,PD,True,True,29,True,2021-03-24T09:09:45+01:00,female,4,True,0
+kixjkvpy01,62.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2021-08-30T13:59:51+02:00,female,3,True,0
+kixjkzc601,74.0,No,Healthy,Secondary,13,ADPD,True,False,27,True,2021-11-16T13:19:10+01:00,female,1,True,0
+kixjl4la01,68.0,Yes,Healthy,Secondary,13,AD,True,False,27,False,2021-08-24T11:54:59+02:00,female,0,True,0
+kixjlbhd01,44.0,Yes,Healthy,Secondary,12,no occurrence,True,True,29,True,2021-03-11T10:35:30+01:00,male,4,True,0
+kixjlily01,56.0,Yes,Healthy,University,20,PD,True,False,28,True,2021-05-17T11:23:11+02:00,male,1,True,0
+kixjlzxe01,36.0,No,Healthy,University,20,PD,True,True,29,True,2021-03-23T10:13:50+01:00,male,4,True,0
+kixjmaqf01,68.0,Yes,Healthy,University,19,no occurrence,True,False,28,True,2021-08-17T13:00:40+02:00,female,1,True,0
+kixjmfl101,59.0,Yes,Healthy,Secondary,14,no occurrence,True,False,29,True,2022-01-24T11:10:01+01:00,female,4,True,0
+kixjmpfa01,71.0,Yes,Healthy,Secondary,15,no occurrence,True,False,29,False,2021-08-24T10:05:13+02:00,female,0,True,0
+kixjmrm001,58.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-08-30T12:33:37+02:00,female,4,True,0
+kixjn5um01,72.0,Yes,Healthy,Secondary,15,no occurrence,True,False,28,False,2021-10-11T09:04:22+02:00,female,1,True,0
+kixjn89u01,56.0,Yes,Healthy,University,21,AD,True,False,29,True,2021-08-30T09:09:28+02:00,female,2,True,0
+kixjnqra01,63.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2022-02-07T09:01:16+01:00,female,6,True,0
+kixjnwlw01,67.0,Yes,Healthy,University,19,no occurrence,True,False,29,True,2022-08-30T12:02:49+02:00,male,0,True,0
+kixjny2y01,58.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-06-15T10:17:29+02:00,male,5,True,0
+kixjo40201,54.0,Yes,Healthy,University,16,no occurrence,True,False,29,True,2022-10-19T11:00:34+02:00,female,3,False,0
+kixjoksv01,73.0,Yes,Healthy,University,18,no occurrence,True,False,29,False,2021-06-10T11:51:33+02:00,male,7,True,0
+kixjoux201,54.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2021-12-06T11:04:18+01:00,female,2,True,0
+kixjp93201,64.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2021-09-21T12:01:06+02:00,female,1,True,0
+kixjp9j501,70.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2021-08-06T09:58:28+02:00,female,6,True,0
+kixjpeld01,67.0,Yes,Healthy,University,20,PD,True,False,26,True,2022-02-07T10:08:40+01:00,female,5,True,0
+kixjpvyz01,57.0,Yes,Healthy,Secondary,15,no occurrence,True,False,28,True,2022-02-03T11:57:35+01:00,male,0,True,0
+kixjq75801,31.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,True,30,False,2021-03-25T12:19:22+01:00,female,11,True,0
+kixjq95t01,69.0,No,Healthy,University,19,AD,True,False,26,True,2022-03-28T10:05:33+02:00,male,0,True,0
+kixjqcp801,65.0,Yes,Healthy,University,19,no occurrence,True,False,28,False,2021-06-10T14:11:55+02:00,male,3,True,0
+kixjqrgh01,55.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-02-07T11:13:34+01:00,female,7,True,0
+kixjqui101,43.0,Yes,Healthy,University,15,no occurrence,True,True,27,True,2021-03-02T15:20:34+01:00,female,11,True,0
+kixjqw6101,57.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2021-03-02T13:52:03+01:00,male,2,True,0
+kixjr33y01,73.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-06-01T08:53:30+02:00,female,3,True,0
+kixjram101,65.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,False,2021-07-01T10:02:53+02:00,female,2,True,0
+kixjrncr01,77.0,Yes,Healthy,University,17,PD,True,False,28,True,2022-05-19T11:09:25+02:00,female,1,True,0
+kixjrsl501,51.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,False,30,True,2022-03-14T11:05:13+01:00,female,0,True,0
+kixjrv9101,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,False,2021-03-15T10:38:48+01:00,female,0,True,0
+kixjsdjm01,74.0,Yes,Healthy,University,17,no occurrence,True,False,27,False,2021-05-31T09:56:14+02:00,male,7,True,0
+kixjskw501,70.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-06-03T14:04:02+02:00,female,2,False,0
+kixjsqvo01,60.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2022-01-10T09:57:09+01:00,female,4,True,0
+kixjt7nl01,66.0,No,Healthy,University,21,no occurrence,True,False,27,True,2021-08-17T10:09:13+02:00,female,-7,True,0
+kixjt8at01,48.0,Yes,Healthy,Secondary,11,no occurrence,True,True,26,True,2021-03-02T16:27:03+01:00,male,3,True,0
+kixju6b401,53.0,Yes,Healthy,Secondary,12,no occurrence,True,True,28,False,2021-07-01T14:12:31+02:00,female,2,False,0
+kixjub0201,70.0,Yes,Healthy,Secondary,15,ADPD,True,False,26,True,2021-12-16T11:45:33+01:00,female,0,True,0
+kixjud8k01,60.0,Yes,Healthy,University,16,no occurrence,True,False,28,True,2022-05-27T10:30:42+02:00,female,2,True,0
+kixjugro01,53.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-03-15T11:49:50+01:00,male,2,True,0
+kixjui2r01,67.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-02-07T14:02:47+01:00,female,5,True,0
+kixjuqnt01,76.0,Yes,Healthy,University,17,no occurrence,True,False,30,True,2021-08-17T14:30:55+02:00,female,1,True,0
+kixjuvrs01,67.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2021-08-31T10:10:43+02:00,female,1,True,0
+kixjv6sk01,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-10-19T11:53:18+02:00,male,4,False,0
+kixjv6vb01,69.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,28,True,2021-09-20T12:04:23+02:00,male,0,True,0
+kixjv8xl01,39.0,No,Healthy,University,17,no occurrence,True,True,28,False,2021-03-31T17:17:38+02:00,female,0,True,0
+kixjvlux01,66.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,False,2021-08-24T13:02:49+02:00,female,0,True,0
+kixjvv2j01,47.0,No,Healthy,University,21,no occurrence,True,True,30,True,2021-06-02T15:41:12+02:00,female,6,False,0
+kixjvz2x01,75.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,False,27,True,2021-12-16T09:58:02+01:00,female,2,True,0
+kixjw4ct01,50.0,No,Healthy,University,17,no occurrence,True,False,28,True,2021-10-19T09:04:33+02:00,female,3,True,0
+kixjw6to01,70.0,Yes,Healthy,University,18,AD,True,False,27,True,2021-08-31T09:15:29+02:00,female,0,True,0
+kixjwd4i01,65.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,False,2021-07-01T13:06:54+02:00,female,0,True,0
+kixjwf8w01,49.0,Yes,Healthy,University,20,no occurrence,True,True,28,False,2021-03-23T18:34:44+01:00,female,4,True,0
+kixjx4j801,51.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2021-09-21T15:05:48+02:00,female,0,True,0
+kixjx7eq01,78.0,Yes,Healthy,Primary,8,no occurrence,True,False,26,True,2022-06-01T13:12:12+02:00,female,3,True,0
+kixjx9wi01,81.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2021-08-06T11:36:37+02:00,female,0,True,0
+kixjxb9401,64.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2021-08-17T11:43:12+02:00,female,1,True,0
+kixjxfx501,55.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-05-19T09:58:33+02:00,male,0,True,0
+kixjxhkv01,55.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2022-04-28T15:11:15+02:00,female,1,True,0
+kixjxhq401,20.0,No,Healthy,Secondary,13,no occurrence,True,True,29,False,2021-04-09T11:20:55+02:00,male,-7,True,0
+kixjxipf01,72.0,Yes,Healthy,Secondary,18,no occurrence,True,False,28,True,2021-08-16T10:49:03+02:00,female,0,True,0
+kixjy26m01,69.0,No,Healthy,University,21,PD,True,False,27,True,2021-11-11T11:54:39+01:00,female,4,True,0
+kixjy95d01,60.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,True,26,True,2022-01-11T10:03:12+01:00,female,1,True,0
+kixjybv001,62.0,Yes,Healthy,Secondary,14,no occurrence,True,True,27,False,2021-02-26T10:38:10+01:00,female,5,True,0
+kixjybxa01,74.0,Yes,Healthy,University,19,no occurrence,True,False,30,False,2021-10-12T14:07:23+02:00,female,2,True,0
+kixjyhqj01,61.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,15,AD,True,False,30,False,2021-06-17T15:25:00+02:00,female,5,True,0
+kixjyi4t01,64.0,Yes,Healthy,Secondary,13,AD,True,False,28,False,2021-09-13T10:52:06+02:00,female,3,True,0
+kixjyima01,81.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-05-05T09:59:24+02:00,female,0,True,0
+kixjyn3401,74.0,Yes,Healthy,University,19,no occurrence,True,False,30,True,2021-09-06T10:57:30+02:00,female,1,True,0
+kixjyqos01,65.0,No,Healthy,University,17,no occurrence,True,False,28,True,2021-08-24T09:20:51+02:00,female,4,True,0
+kixjyr4v01,60.0,No,Healthy,University,18,no occurrence,True,False,27,True,2022-02-10T14:28:21+01:00,male,2,True,0
+kixjzejg01,62.0,Yes,Healthy,University,19,no occurrence,True,False,30,True,2021-06-28T12:32:50+02:00,female,1,True,0
+kixjzm9401,38.0,Yes,Healthy,University,18,PD,True,True,29,False,2021-03-22T10:15:44+01:00,female,2,True,0
+kpc401sg01,67.0,Yes,Parkinson,Secondary,12,AD,True,False,29,False,2021-10-04T13:43:02+02:00,male,2,True,1
+kpc41oyo01,43.0,Yes,Parkinson,Secondary,13,no occurrence,True,True,30,False,2021-09-20T08:59:40+02:00,male,2,True,1
+kpc41xsv01,80.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,23,False,2021-04-08T13:04:45+02:00,female,13,True,1
+kpc43npr01,72.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,28,False,2021-08-25T09:05:12+02:00,male,6,True,1
+kpc44wns01,79.0,Yes,Parkinson,University,16,no occurrence,True,False,25,False,2021-06-17T10:37:38+02:00,male,1,True,1
+kpc45f1s01,41.0,No,Parkinson,Primary,11,AD,True,True,29,False,2021-05-20T14:31:54+02:00,female,8,True,1
+kpc463ho01,73.0,Yes,Parkinson,University,18,PD,True,False,28,False,2021-04-15T11:45:37+02:00,male,7,True,1
+kpc472dx01,62.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,28,False,2021-04-22T14:09:49+02:00,female,6,True,1
+kpc4aq8401,73.0,Yes,Parkinson,Secondary,19,no occurrence,True,False,26,False,2021-04-26T09:33:10+02:00,male,1,True,1
+kpc4aw0y01,76.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,25,False,2021-04-15T13:03:23+02:00,female,3,True,1
+kpc4dfqx01,80.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Primary,11,no occurrence,True,False,26,False,2021-05-06T10:13:23+02:00,female,11,True,1
+kpc4ea1401,69.0,No,Parkinson,Secondary,13,AD,True,False,26,False,2021-10-11T10:13:35+02:00,male,7,True,1
+kpc4exnz01,43.0,Yes,Parkinson,Primary,11,no occurrence,True,True,29,False,2021-09-06T10:25:43+02:00,male,2,True,1
+kpc4f8iz01,47.0,Yes,Parkinson,Secondary,13,no occurrence,True,True,29,False,2021-04-22T12:33:25+02:00,male,3,True,1
+kpc4g8gw01,69.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,18,no occurrence,True,False,28,False,2021-10-25T09:18:51+02:00,male,4,True,1
+kpc4hpli01,62.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,24,False,2021-06-21T09:13:34+02:00,male,6,True,1
+kpc4kfpt01,67.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,28,False,2021-06-14T08:42:37+02:00,male,0,True,1
+kpc4mkfl01,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,13,no occurrence,True,False,24,False,2021-09-03T10:52:24+02:00,female,7,True,1
+kpc4nf4d01,73.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,25,False,2021-05-31T09:22:49+02:00,male,3,True,1
+kpc4oepm01,69.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,13,no occurrence,True,False,25,False,2021-05-17T09:55:31+02:00,male,0,True,1
+kpc4oi1y01,56.0,Yes,Parkinson,Secondary,12,PD,True,False,29,False,2021-05-13T11:12:43+02:00,male,3,True,1
+kpc4olp101,58.0,Yes,Parkinson,Secondary,13,PD,True,False,26,False,2021-05-06T13:17:02+02:00,male,1,True,1
+kpc4t7ze01,71.0,Yes,Parkinson,Primary,12,no occurrence,True,False,27,False,2021-04-26T10:06:09+02:00,male,3,True,1
+kpc4wxf901,48.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,16,no occurrence,True,True,27,False,2021-10-25T13:27:19+02:00,female,0,True,1
+kpc4y7xm01,74.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,17,PD,True,False,22,False,2021-04-19T10:17:53+02:00,male,0,True,1
+kpc4z1vc01,55.0,Yes,Parkinson,University,16,no occurrence,True,False,30,False,2021-05-03T09:35:13+02:00,male,0,True,1
+lj2v9a9r01,63.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,23,True,2023-03-16T12:05:17+01:00,male,0,True,1
+lpvv04o001,71.0,Yes,Healthy,Secondary,17,no occurrence,True,False,29,False,2021-05-26T13:55:15+02:00,female,0,True,0
+lpvv0fgi01,70.0,Yes,Healthy,University,17,no occurrence,True,False,29,False,2021-06-16T09:36:37+02:00,female,0,True,0
+lpvv0ngg01,74.0,Yes,Healthy,University,24,no occurrence,True,True,27,False,2021-05-26T12:45:42+02:00,male,0,True,0
+lpvv12e201,68.0,Yes,Healthy,Secondary,16,no occurrence,True,False,27,False,2021-04-27T14:20:58+02:00,female,0,True,0
+lpvv19em01,77.0,Yes,Healthy,University,17,AD,True,False,27,False,2021-05-11T09:59:40+02:00,male,1,True,0
+lpvv2bof01,55.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,False,2021-06-02T10:05:50+02:00,male,0,False,0
+lpvv2jsj01,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-05-18T13:19:52+02:00,male,0,True,0
+lpvv2rvu01,69.0,Yes,Healthy,University,21,no occurrence,True,False,27,False,2021-06-02T07:57:09+02:00,female,0,True,0
+lpvv2tvr01,44.0,Yes,Healthy,University,17,no occurrence,True,True,26,False,2021-05-04T08:21:45+02:00,female,3,True,0
+lpvv35z401,83.0,No,Healthy,Secondary,14,no occurrence,True,False,29,False,2021-06-22T09:16:53+02:00,female,0,True,0
+lpvv388x01,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-05-05T15:12:33+02:00,female,0,True,0
+lpvv3ngc01,41.0,Yes,Healthy,Secondary,15,no occurrence,True,True,28,False,2021-04-20T10:13:38+02:00,female,1,True,0
+lpvv3ql001,59.0,Yes,Healthy,University,22,no occurrence,True,False,30,False,2021-03-30T12:33:25+02:00,female,0,True,0
+lpvv3qmp01,64.0,No,Healthy,University,18,no occurrence,True,False,29,False,2021-05-25T10:03:45+02:00,male,0,True,0
+lpvv3qxv01,61.0,No,Healthy,University,17,no occurrence,True,False,30,False,2021-04-06T08:50:10+02:00,female,2,True,0
+lpvv3s0r01,63.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-04-20T11:54:18+02:00,female,1,True,0
+lpvv3waw01,24.0,No,Healthy,University,17,AD,True,True,29,False,2021-03-23T09:07:44+01:00,female,0,True,0
+lpvv3yv301,63.0,Yes,Healthy,Secondary,14,no occurrence,True,False,26,False,2021-05-25T12:28:47+02:00,female,0,True,0
+lpvv40lr01,65.0,Yes,Healthy,University,18,no occurrence,True,False,29,False,2021-04-06T10:00:52+02:00,male,1,True,0
+lpvv4bys01,45.0,No,Healthy,Secondary,12,no occurrence,True,True,28,False,2021-04-06T13:35:06+02:00,male,0,True,0
+lpvv4jlp01,69.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,16,no occurrence,True,False,26,False,2021-06-15T09:22:27+02:00,male,0,True,0
+lpvv4rkf01,77.0,No,Parkinson,University,20,PD,True,False,23,False,2021-10-12T08:40:03+02:00,male,0,True,1
+lpvv52tj01,90.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,False,27,False,2021-06-30T10:27:50+02:00,female,0,True,0
+lpvv59m201,69.0,No,Healthy,University,17,no occurrence,True,False,29,False,2021-05-12T07:30:42+02:00,male,0,True,0
+lpvv5u0w01,58.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-04-06T09:13:27+02:00,female,0,True,0
+lpvv69wi01,66.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-05-18T07:39:54+02:00,female,0,True,0
+lpvv6kj401,71.0,Yes,Healthy,Secondary,12,no occurrence,True,True,26,False,2021-05-26T14:42:05+02:00,female,0,True,0
+lpvv6w1w01,57.0,No,Healthy,University,18,no occurrence,True,False,28,False,2021-05-25T12:00:07+02:00,female,0,True,0
+lpvv6wr301,53.0,Yes,Healthy,University,16,no occurrence,True,False,30,False,2021-05-05T15:45:41+02:00,female,0,False,0
+lpvv7gdv01,75.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-05-18T09:33:26+02:00,male,0,True,0
+lpvv8jpj01,73.0,Yes,Healthy,University,17,no occurrence,True,False,29,False,2021-06-15T14:06:35+02:00,female,3,True,0
+lpvv98jo01,58.0,No,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-05-19T08:07:06+02:00,male,0,True,0
+lpvv9ksc01,64.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,22,no occurrence,True,False,29,False,2021-06-16T11:17:25+02:00,male,4,False,0
+lpvv9nbr01,80.0,Yes,Healthy,University,18,no occurrence,True,False,26,False,2021-06-30T09:14:12+02:00,female,0,True,0
+lpvv9oae01,52.0,Yes,Healthy,University,17,no occurrence,True,False,27,False,2021-04-27T07:17:16+02:00,male,0,True,0
+lpvv9p7o01,50.0,Yes,Healthy,University,18,AD,True,False,30,False,2021-03-30T10:49:28+02:00,female,0,True,0
+lpvva6to01,53.0,Yes,Healthy,University,17,no occurrence,True,False,29,False,2021-03-23T10:01:51+01:00,male,7,True,0
+lpvva71e01,68.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,False,2021-06-01T11:09:11+02:00,female,0,True,0
+lpvva86h01,69.0,No,Healthy,University,24,no occurrence,True,False,26,False,2021-05-05T08:38:56+02:00,male,0,True,0
+lpvvacqk01,76.0,No,Healthy,Secondary,13,no occurrence,True,False,26,False,2022-05-10T09:50:43+02:00,female,2,False,0
+lpvvai8601,51.0,Yes,Healthy,University,18,ADPD,True,False,28,False,2021-05-12T16:46:57+02:00,female,0,True,0
+lpvvao1201,51.0,Yes,Healthy,University,16,no occurrence,True,False,26,False,2021-06-01T08:54:47+02:00,male,0,False,0
+lpvvapd701,45.0,Yes,Healthy,University,17,no occurrence,True,True,29,False,2021-05-04T09:06:01+02:00,female,0,True,0
+lpvvasvx01,70.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,False,2021-05-25T13:43:36+02:00,male,1,True,0
+lpvvavyz01,45.0,Yes,Healthy,University,17,no occurrence,True,True,28,False,2021-04-27T08:22:14+02:00,female,0,True,0
+lpvvbcep01,74.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,20,no occurrence,True,False,26,False,2021-05-04T13:31:09+02:00,male,0,True,0
+lpvvbe1m01,55.0,Yes,Healthy,University,16,no occurrence,True,False,28,False,2021-05-18T08:31:47+02:00,female,5,True,0
+lpvvbefs01,62.0,Yes,Healthy,Secondary,13,no occurrence,True,True,28,False,2021-06-01T11:31:32+02:00,female,0,True,0
+lpvvbez201,43.0,Yes,Healthy,Secondary,12,no occurrence,True,True,30,False,2021-05-04T08:43:36+02:00,female,7,True,0
+lpvvbjsg01,66.0,Yes,Healthy,University,18,AD,True,False,27,False,2021-04-27T10:26:36+02:00,female,1,True,0
+lpvvbzlp01,77.0,No,Healthy,Secondary,15,no occurrence,True,False,27,False,2022-05-06T15:07:17+02:00,female,0,True,0
+lpvvc4b201,58.0,Yes,Healthy,University,18,AD,True,False,30,False,2021-04-27T09:37:03+02:00,male,0,True,0
+lpvvcfov01,53.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,30,False,2021-04-20T12:47:37+02:00,male,0,True,0
+lpvvcyrc01,44.0,Yes,Healthy,University,17,no occurrence,True,True,26,False,2021-04-13T12:53:28+02:00,male,0,True,0
+lpvvd5xh01,68.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-06-01T07:31:45+02:00,female,0,True,0
+lpvvddvd01,57.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,False,2021-05-26T08:29:31+02:00,male,0,False,0
+lpvvdew401,72.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,28,no occurrence,True,False,26,False,2021-06-16T09:11:16+02:00,male,0,False,0
+lpvvdg7k01,29.0,Yes,Healthy,University,18,AD,True,True,30,False,2021-03-16T12:52:09+01:00,female,0,True,0
+lpvvdgh101,63.0,No,Healthy,University,18,AD,True,False,27,False,2021-05-19T14:31:21+02:00,male,0,True,0
+lpvvdi8m01,65.0,No,Healthy,University,17,no occurrence,True,False,27,False,2021-05-26T13:35:27+02:00,female,0,True,0
+lpvvdjca01,52.0,No,Healthy,University,18,no occurrence,True,False,29,False,2022-05-06T15:57:58+02:00,male,1,False,0
+lpvvdoz201,30.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,19,no occurrence,True,True,30,False,2021-04-27T15:00:03+02:00,female,0,True,0
+lpvvdrmx01,52.0,Yes,Healthy,University,17,no occurrence,True,False,30,False,2021-05-05T09:34:46+02:00,female,0,True,0
+lpvvdty801,54.0,Yes,Healthy,University,17,AD,True,False,30,False,2021-05-05T08:01:55+02:00,female,0,True,0
+lpvvdzhp01,54.0,Yes,Healthy,University,18,no occurrence,True,False,30,False,2021-05-04T08:02:18+02:00,female,0,True,0
+lpvve7j801,57.0,Yes,Healthy,University,16,no occurrence,True,False,28,False,2021-04-06T11:52:32+02:00,female,0,True,0
+lpvvekha01,82.0,Yes,Healthy,Secondary,13,no occurrence,True,True,26,False,2021-05-26T08:02:04+02:00,male,0,True,0
+lpvvense01,57.0,Yes,Healthy,University,18,no occurrence,True,False,28,False,2021-05-25T07:46:30+02:00,male,0,True,0
+lpvveonx01,67.0,Yes,Healthy,Secondary,14,no occurrence,True,False,29,False,2021-06-01T09:52:53+02:00,female,0,True,0
+lpvveqau01,58.0,Yes,Healthy,University,17,no occurrence,True,False,26,False,2021-05-11T07:43:14+02:00,male,0,True,0
+lpvvfbou01,81.0,No,Healthy,Secondary,12,no occurrence,True,False,26,False,2021-05-18T09:56:19+02:00,male,0,True,0
+lpvvfuxe01,80.0,Yes,Healthy,Secondary,15,no occurrence,True,False,27,False,2021-05-19T12:48:59+02:00,female,3,True,0
+lpvvg29101,74.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-06-22T08:17:03+02:00,male,0,True,0
+lpvvg39e01,65.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,False,2021-06-02T13:29:09+02:00,female,0,True,0
+lpvvg6pj01,57.0,Yes,Healthy,University,16,no occurrence,True,False,29,False,2021-05-19T15:11:58+02:00,male,0,True,0
+lpvvgcwo01,76.0,No,Healthy,University,18,no occurrence,True,False,27,False,2021-03-02T08:57:47+01:00,female,0,True,0
+lpvvgetm01,51.0,Yes,Healthy,University,16,no occurrence,True,False,27,False,2021-04-20T07:56:44+02:00,female,0,True,0
+lpvvgvrx01,53.0,Yes,Healthy,University,17,AD,True,False,26,False,2021-04-20T07:11:12+02:00,female,0,True,0
+lpvvgyhl01,55.0,Yes,Healthy,University,16,no occurrence,True,False,27,False,2021-04-06T08:04:04+02:00,male,0,True,0
+lpvvh6jo01,69.0,Yes,Healthy,University,18,no occurrence,True,False,29,False,2021-05-19T09:29:28+02:00,male,4,True,0
+lpvvhcpp01,71.0,Yes,Healthy,University,21,no occurrence,True,False,29,False,2021-04-27T13:57:39+02:00,male,0,True,0
+lpvvhite01,54.0,No,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-05-12T15:01:19+02:00,male,0,True,0
+lpvvhrb601,44.0,No,Healthy,University,17,no occurrence,True,True,28,False,2021-05-04T09:25:17+02:00,female,6,True,0
+lpvvhrka01,60.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,28,False,2021-06-02T13:00:44+02:00,male,0,True,0
+lpvvhzym01,48.0,Yes,Healthy,University,17,AD,True,True,29,False,2021-04-27T12:10:45+02:00,female,8,True,0
+lpvvi0l101,47.0,No,Healthy,University,17,no occurrence,True,True,30,False,2021-05-05T16:10:11+02:00,female,0,True,0
+lpvvi2p201,79.0,Yes,Healthy,Secondary,10,no occurrence,True,False,27,False,2021-05-11T13:47:01+02:00,female,0,True,0
+lpvvi31301,76.0,Yes,Healthy,Secondary,11,no occurrence,True,False,27,False,2021-05-12T09:54:36+02:00,male,1,True,0
+lpvvjhl101,64.0,Yes,Healthy,University,20,no occurrence,True,False,29,False,2021-05-26T08:56:11+02:00,male,0,True,0
+lpvvjook01,56.0,Yes,Healthy,University,20,no occurrence,True,False,30,False,2021-04-13T08:56:19+02:00,female,0,True,0
+lpvvkqxd01,55.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,22,no occurrence,True,False,29,False,2022-05-10T09:20:15+02:00,female,3,False,0
+lpvvkyy901,81.0,Yes,Healthy,University,17,no occurrence,True,False,27,False,2021-06-29T14:36:40+02:00,male,0,True,0
+lpvvl4ad01,47.0,Yes,Healthy,University,17,no occurrence,True,True,30,False,2021-04-06T13:14:21+02:00,female,0,True,0
+lpvvld5d01,67.0,Yes,Healthy,University,24,no occurrence,True,False,28,False,2021-06-01T09:27:31+02:00,female,0,True,0
+lpvvldr901,74.0,Yes,Healthy,University,17,no occurrence,True,False,30,False,2021-05-11T08:39:16+02:00,male,0,True,0
+lpvvlqdy01,71.0,Yes,Healthy,University,18,no occurrence,True,False,26,False,2021-06-15T07:34:07+02:00,female,0,True,0
+lpvvltzr01,71.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,False,2021-06-01T12:42:02+02:00,male,0,True,0
+lpvvlumm01,56.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-05-12T09:20:57+02:00,female,2,True,0
+lpvvm4fp01,67.0,Yes,Healthy,Secondary,14,no occurrence,True,False,29,False,2021-05-25T09:26:34+02:00,female,0,True,0
+lpvvm8cz01,65.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-05-19T09:00:09+02:00,female,0,True,0
+lpvvmbvn01,63.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-06-02T08:51:36+02:00,female,0,True,0
+lpvvmhfq01,69.0,Yes,Healthy,Primary,9,no occurrence,True,False,26,False,2021-06-01T08:16:44+02:00,female,0,True,0
+lpvvmmy601,65.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-06-01T12:20:59+02:00,female,0,True,0
+lpvvn3l601,64.0,Yes,Healthy,University,19,no occurrence,True,False,29,False,2021-05-05T10:01:51+02:00,male,0,True,0
+lpvvnf1p01,54.0,No,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-04-20T07:33:51+02:00,female,0,True,0
+lpvvnkoz01,65.0,Yes,Healthy,University,18,no occurrence,True,False,30,False,2021-06-02T08:21:23+02:00,female,0,True,0
+lpvvnoij01,69.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-05-18T09:02:14+02:00,male,0,True,0
+lpvvo6hy01,67.0,Yes,Healthy,University,17,no occurrence,True,False,27,False,2021-05-25T15:10:58+02:00,female,4,True,0
+lpvvo7v201,71.0,No,Healthy,University,18,no occurrence,True,False,29,False,2021-06-02T14:36:22+02:00,female,0,True,0
+lpvvohj201,66.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-05-11T09:05:44+02:00,male,5,True,0
+lpvvokda01,75.0,No,Healthy,University,18,no occurrence,True,False,29,False,2021-04-20T14:01:48+02:00,male,0,True,0
+lpvvon6301,47.0,No,Healthy,University,20,no occurrence,True,True,30,False,2021-04-13T08:06:32+02:00,female,0,True,0
+lpvvoptd01,66.0,Yes,Healthy,University,16,no occurrence,True,False,28,False,2021-05-25T14:51:44+02:00,female,2,True,0
+lpvvovdy01,73.0,Yes,Healthy,University,17,no occurrence,True,False,27,False,2021-03-05T13:02:10+01:00,female,2,True,0
+lpvvoye601,59.0,Yes,Healthy,University,18,PD,True,False,27,False,2021-05-04T07:31:01+02:00,female,4,True,0
+lpvvozql01,73.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,28,False,2021-06-15T07:57:39+02:00,male,0,True,0
+lpvvp5sx01,60.0,Yes,Healthy,Secondary,12,AD,True,False,28,False,2021-05-05T09:09:09+02:00,male,6,True,0
+lpvvp98901,66.0,Yes,Healthy,Primary,8,no occurrence,True,False,28,False,2021-04-06T12:32:26+02:00,male,0,True,0
+lpvvp9ya01,71.0,No,Healthy,Secondary,11,no occurrence,True,False,28,False,2021-06-15T12:01:20+02:00,male,2,True,0
+lpvvpl1q01,71.0,Yes,Healthy,University,16,no occurrence,True,False,30,False,2021-04-06T07:41:19+02:00,female,0,True,0
+lpvvpory01,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,True,26,False,2021-03-05T13:49:01+01:00,female,0,True,0
+lpvvpqn201,68.0,No,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-05-18T13:41:42+02:00,male,0,True,0
+lpvvptwv01,73.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-06-01T10:27:59+02:00,female,0,True,0
+lpvvpxmn01,61.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,False,29,False,2021-04-20T08:20:04+02:00,male,0,True,0
+lpvvpyuk01,63.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,27,False,2021-06-01T11:54:03+02:00,female,2,True,1
+lpvvq9cm01,90.0,Yes,Healthy,University,19,no occurrence,True,False,27,False,2021-06-30T09:40:24+02:00,female,0,True,0
+lpvvqavb01,58.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,False,2021-05-26T14:16:10+02:00,female,0,True,0
+lpvvqb8501,59.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,11,no occurrence,True,False,28,False,2021-04-27T07:41:48+02:00,female,4,True,0
+lpvvqezh01,35.0,Yes,Healthy,Secondary,14,no occurrence,True,True,28,False,2021-03-30T14:46:47+02:00,male,0,True,0
+lpvvqhjw01,56.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-05-12T15:46:55+02:00,female,0,True,0
+lpvvr0tm01,64.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,False,2021-05-18T08:00:51+02:00,female,0,True,0
+lpvvr2ac01,63.0,Yes,Healthy,University,21,no occurrence,True,False,29,False,2021-06-01T13:27:15+02:00,female,0,True,0
+lpvvrn0h01,45.0,Yes,Healthy,University,18,no occurrence,True,True,30,False,2021-04-13T07:16:18+02:00,female,0,True,0
+lpvvrqlh01,,X,Healthy,X,0,X,True,False,27,False,2022-11-02T11:51:19+01:00,X,1,True,0
+lpvvrwch01,51.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,False,2022-05-06T15:36:07+02:00,female,0,False,0
+lpvvs2mr01,44.0,Yes,Healthy,University,17,no occurrence,True,True,29,False,2021-04-20T12:24:20+02:00,female,0,True,0
+lpvvsw9o01,53.0,Yes,Healthy,University,18,no occurrence,True,False,29,False,2021-04-13T12:03:50+02:00,female,0,True,0
+lpvvt08z01,54.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,False,2021-05-12T08:23:25+02:00,male,0,True,0
+lpvvt3o301,62.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-05-25T14:38:40+02:00,female,2,True,0
+lpvvt4ld01,26.0,Yes,Healthy,University,18,no occurrence,True,True,30,False,2021-03-23T12:58:04+01:00,female,0,True,0
+lpvvtgbt01,68.0,Yes,Healthy,University,18,no occurrence,True,False,27,False,2021-06-15T09:49:27+02:00,female,5,True,0
+lpvvtnab01,64.0,No,Healthy,University,20,AD,True,False,26,False,2021-05-25T12:52:14+02:00,male,1,True,0
+lpvvtopt01,71.0,Yes,Healthy,University,18,no occurrence,True,False,27,False,2021-06-16T10:32:05+02:00,female,0,True,0
+lpvvup7c01,43.0,Yes,Healthy,University,17,no occurrence,True,True,29,False,2021-04-13T08:32:28+02:00,female,0,False,0
+lpvvuqtp01,46.0,No,Healthy,University,17,no occurrence,True,True,30,False,2021-04-06T11:30:01+02:00,female,0,True,0
+lpvvuuhm01,75.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-03-05T12:32:14+01:00,female,9,True,0
+lpvvvsrr01,52.0,Yes,Healthy,University,16,no occurrence,True,False,28,False,2021-05-25T08:10:25+02:00,female,1,True,0
+lpvvw4e101,77.0,Yes,Healthy,Secondary,15,no occurrence,True,False,27,False,2021-05-26T13:09:40+02:00,female,3,True,0
+lpvvweke01,71.0,Yes,Healthy,University,19,no occurrence,True,False,26,False,2021-05-04T10:49:47+02:00,male,2,True,0
+lpvvwplt01,79.0,No,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-06-16T10:08:33+02:00,female,0,True,0
+lpvvx29w01,41.0,Yes,Healthy,University,18,no occurrence,True,True,26,False,2021-03-16T10:26:35+01:00,female,0,True,0
+lpvvx34x01,67.0,Yes,Healthy,University,23,no occurrence,True,False,28,False,2021-06-02T10:25:36+02:00,female,0,True,0
+lpvvx73m01,61.0,Yes,Healthy,University,16,no occurrence,True,False,30,False,2021-05-11T10:47:30+02:00,female,0,True,0
+lpvvx9zk01,61.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,False,27,False,2021-05-11T11:53:22+02:00,male,0,True,0
+lpvvxb2d01,57.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,False,2021-04-06T12:52:09+02:00,male,3,True,0
+lpvvxkpt01,51.0,Yes,Healthy,University,16,no occurrence,True,False,30,False,2021-04-13T07:44:54+02:00,female,0,True,0
+lpvvxm2y01,74.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,False,2021-05-04T10:31:44+02:00,female,3,True,0
+lpvvxrzf01,60.0,No,Healthy,Secondary,12,no occurrence,True,False,27,False,2021-05-18T07:14:28+02:00,male,0,True,0
+lpvvxt9n01,59.0,Yes,Healthy,University,17,ADPD,True,False,28,False,2021-05-12T16:09:48+02:00,female,6,True,0
+lpvvxy8z01,60.0,Yes,Healthy,Secondary,16,AD,True,False,27,False,2022-05-10T14:00:01+02:00,female,5,False,0
+lpvvy09501,78.0,Yes,Healthy,Secondary,16,no occurrence,True,False,27,False,2021-05-04T07:05:01+02:00,female,0,True,0
+lpvvy1or01,59.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,False,2021-05-19T07:33:29+02:00,male,0,True,0
+lpvvypwh01,45.0,Yes,Healthy,University,17,no occurrence,True,True,27,False,2021-04-13T10:23:23+02:00,female,0,True,0
+lpvvzb4o01,51.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,False,30,False,2021-04-13T09:30:31+02:00,female,0,True,0
+lpvvzz5k01,43.0,No,Healthy,Secondary,13,no occurrence,True,True,28,False,2021-04-27T08:01:11+02:00,male,7,True,0
+mzy7jv5h01,59.0,Yes,Healthy,University,21,no occurrence,True,False,29,True,2022-08-07T13:20:19+02:00,female,0,True,0
+noahczv201,71.0,Yes,Healthy,Secondary,15,AD,True,False,30,True,2021-12-05T11:49:51+01:00,male,1,True,0
+noahgrlr01,51.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,27,False,2022-01-08T17:13:42+01:00,female,3,True,0
+o2kg08w101,50.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-07-23T16:03:01+02:00,male,4,True,0
+o2kg0j7w01,75.0,Yes,Healthy,Secondary,14,no occurrence,True,False,26,True,2022-06-20T11:03:32+02:00,male,0,True,0
+o2kg22o801,60.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,True,2022-07-07T11:49:19+02:00,female,1,True,0
+o2kg2vcm01,67.0,Yes,Healthy,University,21,no occurrence,True,False,29,True,2022-06-07T10:42:15+02:00,female,3,True,0
+o2kg3c7k01,50.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,True,2022-09-07T13:10:17+02:00,female,1,True,0
+o2kg3gy201,56.0,No,Healthy,University,17,no occurrence,True,False,28,True,2022-08-11T08:18:11+02:00,female,7,True,0
+o2kg4bxf01,57.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2022-07-07T10:15:02+02:00,female,4,True,0
+o2kg4ivh01,57.0,No,Healthy,University,16,no occurrence,True,False,28,True,2022-07-21T11:12:15+02:00,male,1,True,0
+o2kg559c01,54.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-07-07T20:18:06+02:00,female,4,True,0
+o2kg577t01,56.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,15,no occurrence,True,False,26,True,2022-07-09T13:29:29+02:00,female,3,True,0
+o2kg5bi301,69.0,No,Healthy,Primary,17,no occurrence,True,False,29,True,2022-11-03T14:52:32+01:00,female,6,True,0
+o2kg76ha01,56.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2022-08-11T09:45:30+02:00,female,0,True,0
+o2kg8lmc01,50.0,Yes,Healthy,Secondary,12,ADPD,True,False,28,True,2022-09-07T12:47:19+02:00,male,2,True,0
+o2kg8qj901,65.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,28,True,2022-07-07T19:41:55+02:00,female,5,True,0
+o2kg98kz01,51.0,Yes,Healthy,Secondary,11,no occurrence,True,False,26,True,2022-07-08T14:12:46+02:00,female,0,True,0
+o2kgaei301,58.0,Yes,Healthy,Secondary,14,no occurrence,True,False,28,True,2022-09-15T10:18:46+02:00,female,2,True,0
+o2kgafym01,52.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-08-17T14:14:33+02:00,female,3,True,0
+o2kgalju01,50.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2022-07-11T17:14:44+02:00,female,3,True,0
+o2kgbizi01,72.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,True,2022-06-21T10:01:22+02:00,female,5,True,0
+o2kgbv4w01,59.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-09-14T07:26:05+02:00,female,4,True,0
+o2kgbz7w01,50.0,Yes,Healthy,Secondary,14,no occurrence,True,False,26,True,2022-08-17T11:37:53+02:00,female,3,True,0
+o2kgc0hm01,64.0,Yes,Healthy,University,18,no occurrence,True,False,30,True,2022-07-23T16:26:05+02:00,male,0,True,0
+o2kgcdfq01,53.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-09-09T14:52:44+02:00,female,0,True,0
+o2kgdu7z01,54.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,29,True,2022-09-09T14:32:41+02:00,male,0,True,0
+o2kgdyif01,50.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2022-08-17T13:39:14+02:00,female,7,True,0
+o2kgdzhe01,70.0,Yes,Healthy,Secondary,11,no occurrence,True,False,27,True,2022-09-07T11:11:48+02:00,female,2,True,0
+o2kgec7301,79.0,Yes,Healthy,University,15,no occurrence,True,False,26,True,2022-09-04T19:18:01+02:00,female,1,True,0
+o2kgf3vp01,56.0,Yes,Healthy,University,17,no occurrence,True,False,30,True,2022-06-20T09:12:50+02:00,female,1,True,0
+o2kgfhlq01,55.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2022-11-03T14:02:02+01:00,female,0,True,0
+o2kgfly101,71.0,No,Healthy,University,18,no occurrence,True,False,28,True,2022-06-21T11:02:01+02:00,female,8,True,0
+o2kggaxc01,75.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,PD,True,False,27,True,2022-07-12T16:23:31+02:00,male,1,True,0
+o2kggfem01,52.0,Yes,Healthy,University,17,no occurrence,True,False,27,True,2022-08-09T12:14:21+02:00,female,3,True,0
+o2kgh3wt01,71.0,Yes,Healthy,University,18,AD,True,False,28,True,2022-09-14T14:03:30+02:00,female,0,True,0
+o2kgid5201,56.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,True,2022-09-02T15:56:58+02:00,female,6,True,0
+o2kgiwpj01,61.0,No,Healthy,University,16,no occurrence,True,False,29,True,2022-06-21T14:10:43+02:00,female,0,True,0
+o2kgj0mm01,65.0,Yes,Healthy,University,21,no occurrence,True,False,26,True,2022-07-23T15:26:59+02:00,female,4,True,0
+o2kgjpgr01,66.0,Yes,Healthy,University,19,no occurrence,True,False,28,True,2022-07-01T14:55:10+02:00,male,2,True,0
+o2kgk0t701,51.0,No,Healthy,University,17,no occurrence,True,False,30,True,2022-07-21T12:15:15+02:00,female,1,True,0
+o2kgk9bj01,61.0,Yes,Healthy,Primary,9,no occurrence,True,False,27,True,2022-07-07T20:46:43+02:00,female,0,True,0
+o2kgkx6901,80.0,Yes,Parkinson,Secondary,12,PD,True,False,22,True,2022-06-30T10:52:52+02:00,female,3,True,1
+o2kglu8h01,62.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-09-15T13:12:58+02:00,male,3,False,0
+o2kgm0hh01,64.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-09-08T20:00:59+02:00,male,1,True,0
+o2kgnoum01,50.0,Yes,Healthy,University,17,PD,True,False,27,True,2022-09-07T13:44:41+02:00,female,6,True,0
+o2kgnyl001,59.0,Yes,Healthy,University,16,no occurrence,True,False,27,True,2022-06-10T21:04:12+02:00,female,2,True,0
+o2kgoghq01,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-07-01T16:13:03+02:00,female,5,True,0
+o2kgouaq01,54.0,Yes,Healthy,Secondary,14,no occurrence,True,False,26,True,2022-07-08T19:31:43+02:00,female,1,True,0
+o2kgp6q901,80.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,28,True,2022-07-11T16:28:50+02:00,female,0,True,0
+o2kgpblm01,54.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2022-10-13T13:31:56+02:00,female,5,True,0
+o2kgqicx01,60.0,No,Healthy,University,23,no occurrence,True,False,30,True,2022-06-09T17:58:36+02:00,male,5,True,0
+o2kgr1lj01,73.0,Yes,Healthy,University,19,no occurrence,True,False,26,True,2022-10-13T12:28:21+02:00,female,1,True,0
+o2kgrkvz01,66.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-09-13T11:13:41+02:00,female,3,True,0
+o2kgrnb901,62.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-09-15T13:32:48+02:00,female,8,True,0
+o2kgrsv501,70.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2022-07-12T17:47:03+02:00,female,5,True,0
+o2kgs3hv01,66.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-06-21T09:04:21+02:00,female,0,True,0
+o2kgsqyg01,62.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2022-09-13T13:12:29+02:00,female,5,True,0
+o2kgtwiz01,57.0,Yes,Healthy,University,17,no occurrence,True,False,30,True,2022-09-04T17:18:17+02:00,female,2,True,0
+o2kguivo01,70.0,Yes,Healthy,University,18,AD,True,False,30,True,2022-11-03T13:02:43+01:00,female,1,True,0
+o2kgupp201,53.0,No,Healthy,University,17,no occurrence,True,False,28,True,2022-08-09T13:23:31+02:00,female,1,True,0
+o2kgvzy301,60.0,Yes,Healthy,University,23,no occurrence,True,False,29,True,2022-09-12T10:19:25+02:00,female,3,True,0
+o2kgwhfl01,57.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,False,28,True,2022-07-07T10:56:56+02:00,female,4,True,0
+o2kgwn7f01,57.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2022-08-09T12:37:02+02:00,female,6,True,0
+o2kgwvif01,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-06-21T13:04:16+02:00,female,0,True,0
+o2kgxnk901,59.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,True,2022-09-14T07:38:23+02:00,male,3,True,0
+o2kgy6fb01,67.0,Yes,Healthy,University,21,no occurrence,True,False,26,True,2022-07-08T12:33:41+02:00,female,2,True,0
+o2kgyf6e01,63.0,Yes,Healthy,Secondary,14,no occurrence,True,False,30,True,2022-09-04T16:31:54+02:00,male,0,True,0
+o2kgyoew01,61.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2022-09-02T10:37:58+02:00,female,2,True,0
+o2kgyywx01,58.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,29,True,2022-09-02T16:23:52+02:00,male,4,True,0
+o2kgz2y101,65.0,Yes,Healthy,University,20,PD,True,False,27,True,2022-09-14T16:10:00+02:00,female,2,True,0
+o2kgzthq01,72.0,Yes,Parkinson,University,17,no occurrence,True,False,23,True,2022-10-27T14:28:46+02:00,male,0,True,1
+o2kgzymv01,56.0,No,Healthy,University,20,no occurrence,True,False,30,True,2022-07-21T11:34:26+02:00,female,3,True,0
+qu3o3cei01,53.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,16,no occurrence,True,False,27,True,2022-09-12T18:06:13+02:00,male,11,True,0
+qu3okzcn01,73.0,Yes,Healthy,Secondary,12,AD,True,False,29,True,2022-04-14T09:20:34+02:00,female,11,True,0
+qu3olur901,87.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-04-28T17:18:07+02:00,female,5,True,0
+qu3or7lj01,53.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2022-05-06T08:23:17+02:00,female,4,True,0
+qu3otbs501,75.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-04-14T10:21:12+02:00,female,1,True,0
+qu3ouqfu01,88.0,Yes,Healthy,Primary,8,no occurrence,True,False,28,True,2022-04-14T08:07:50+02:00,female,3,True,0
+r0pz1zt301,79.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Primary,8,no occurrence,True,False,24,False,2023-02-17T11:13:18+01:00,female,3,True,1
+r0pz2yw701,22.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,16,no occurrence,True,True,29,True,2022-11-12T15:50:23+01:00,female,2,True,0
+r0pzas5q01,74.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,False,26,False,2023-02-17T12:19:28+01:00,female,0,True,0
+r0pzmad901,90.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,13,PD,True,False,23,False,2023-03-03T11:31:55+01:00,female,5,True,1
+r0pznn3401,66.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2022-12-13T13:14:02+01:00,female,9,True,0
+r0pztfer01,89.0,Yes,Parkinson,University,21,no occurrence,True,False,20,False,2023-01-26T11:56:50+01:00,male,4,True,1
+s9cq5xgj01,50.0,No,Healthy,University,18,AD,True,False,26,True,2023-02-16T12:11:27+01:00,male,2,True,0
+s9cq7cji01,71.0,Yes,Parkinson,Secondary,13,PD,True,False,27,True,2023-02-02T11:22:22+01:00,male,4,True,1
+s9cqfgwi01,84.0,Yes,Parkinson,University,17,no occurrence,True,False,26,True,2023-03-02T08:55:19+01:00,male,0,True,1
+s9cqg2o501,75.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2023-02-17T14:23:42+01:00,female,2,True,0
+s9cqhee101,56.0,Yes,Healthy,University,19,no occurrence,True,False,30,True,2023-02-16T12:54:28+01:00,female,1,True,0
+s9cqjjlg01,40.0,Yes,Healthy,University,22,no occurrence,True,False,28,True,2023-02-16T09:22:28+01:00,male,3,True,0
+s9cqm09i01,29.0,No,Healthy,University,16,no occurrence,True,False,28,True,2023-02-16T14:10:20+01:00,male,0,True,0
+s9cqojl801,77.0,No,Healthy,Secondary,12,no occurrence,True,False,28,True,2023-02-17T11:53:52+01:00,female,0,True,0
+s9cqonjv01,70.0,Yes,Parkinson,University,17,no occurrence,True,False,24,True,2023-03-02T11:43:09+01:00,male,3,True,1
+s9cqsf7f01,51.0,Yes,Healthy,University,18,no occurrence,True,False,30,True,2023-02-16T15:44:29+01:00,male,1,True,0
+s9cqss4a01,63.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,12,no occurrence,True,False,27,True,2023-02-02T12:35:42+01:00,male,5,True,1
+s9cqzesh01,66.0,Yes,Healthy,University,18,AD,True,False,29,True,2023-02-16T11:26:58+01:00,male,1,True,0
+sfpqhw7k01,83.0,Yes,Parkinson,University,16,no occurrence,True,False,20,True,2023-03-03T08:41:58+01:00,female,3,True,1
+sfpqle6101,83.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,20,AD,True,False,22,True,2022-12-12T13:16:20+01:00,male,10,True,1
+sfpqnwqv01,84.0,No,Parkinson,Secondary,11,no occurrence,True,False,21,True,2023-03-03T10:04:18+01:00,female,1,True,1
+sfpqxrt501,54.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2022-12-05T09:33:18+01:00,female,1,True,0
+tbc501f201,65.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,16,no occurrence,True,False,27,True,2022-06-01T12:43:12+02:00,female,5,False,0
+tbc515xd01,79.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,29,True,2022-02-03T13:36:23+01:00,male,9,True,1
+tbc51fid01,66.0,Yes,Parkinson,University,28,no occurrence,True,False,26,True,2021-12-03T13:08:37+01:00,male,2,True,1
+tbc51ig701,74.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,22,no occurrence,True,False,29,True,2021-12-06T14:27:23+01:00,female,2,True,0
+tbc51rtj01,69.0,Yes,Parkinson,Secondary,13,AD,True,False,27,True,2021-12-16T08:59:20+01:00,female,1,True,1
+tbc520tv01,54.0,Yes,Healthy,University,17,PD,True,False,28,True,2022-06-02T08:56:40+02:00,male,1,False,0
+tbc529ju01,74.0,No,Parkinson,University,17,no occurrence,True,False,21,False,2021-11-08T09:10:31+01:00,male,1,True,1
+tbc52r6f01,69.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-04-18T19:02:27+02:00,female,1,False,0
+tbc530su01,42.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,12,ADPD,True,True,28,True,2021-11-22T11:58:55+01:00,male,4,True,1
+tbc53fwu01,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,13,no occurrence,True,False,27,True,2022-09-06T11:19:55+02:00,female,3,True,1
+tbc53mzt01,66.0,Yes,Parkinson,University,18,no occurrence,True,False,30,True,2021-11-15T10:25:41+01:00,female,1,True,1
+tbc54a9101,81.0,No,Healthy,Secondary,10,no occurrence,True,False,27,True,2022-12-05T09:36:07+01:00,male,1,True,0
+tbc54l9901,44.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,12,no occurrence,True,True,29,True,2022-09-27T08:35:46+02:00,female,3,True,1
+tbc551k601,75.0,Yes,Parkinson,University,19,no occurrence,True,False,23,True,2022-02-03T09:10:30+01:00,male,0,True,1
+tbc55x4e01,67.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,19,no occurrence,True,False,27,True,2021-12-14T10:50:02+01:00,female,11,True,0
+tbc5615601,56.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,13,no occurrence,True,False,26,True,2021-12-02T11:03:44+01:00,female,0,True,1
+tbc56kyn01,79.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-05-31T13:14:37+02:00,female,1,False,0
+tbc570ey01,76.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,26,True,2021-11-22T11:01:22+01:00,female,7,True,1
+tbc57al401,70.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,27,True,2022-05-18T09:18:12+02:00,female,1,True,1
+tbc57wmh01,70.0,No,Parkinson,Secondary,13,no occurrence,True,False,20,True,2022-09-26T13:26:57+02:00,male,5,True,1
+tbc5903u01,64.0,No,Parkinson,University,18,no occurrence,True,False,22,True,2023-01-24T10:22:29+01:00,male,2,True,1
+tbc59a3j01,72.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,27,True,2022-03-17T14:10:02+01:00,female,4,True,1
+tbc59u3z01,73.0,Yes,Healthy,University,12,no occurrence,True,False,28,True,2022-01-21T11:11:00+01:00,female,5,True,0
+tbc5ajat01,68.0,Yes,Parkinson,Secondary,12,PD,True,False,24,True,2022-01-13T10:53:21+01:00,male,2,True,1
+tbc5b02p01,71.0,Yes,Healthy,Secondary,13,PD,True,False,28,False,2021-11-06T13:58:08+01:00,female,9,True,0
+tbc5bu2q01,67.0,Yes,Parkinson,University,18,no occurrence,True,False,28,True,2021-12-02T11:44:40+01:00,male,1,True,1
+tbc5cc9001,69.0,Yes,Parkinson,University,18,no occurrence,True,False,26,False,2021-10-25T08:47:37+02:00,female,4,True,1
+tbc5dgjb01,71.0,Yes,Parkinson,Secondary,14,no occurrence,True,False,29,True,2021-12-09T11:26:33+01:00,female,3,True,1
+tbc5es0q01,55.0,No,Parkinson,Secondary,12,no occurrence,True,False,29,True,2022-03-15T09:22:54+01:00,male,12,True,1
+tbc5es9b01,68.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,29,True,2022-06-13T09:20:15+02:00,male,0,True,1
+tbc5evji01,75.0,Yes,Healthy,University,18,PD,True,False,29,True,2022-05-31T10:18:15+02:00,female,0,False,0
+tbc5fqen01,59.0,No,Healthy,Secondary,13,PD,True,False,28,True,2022-01-20T15:00:32+01:00,female,9,True,0
+tbc5fzdu01,67.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,23,False,2021-10-12T10:42:55+02:00,male,7,True,1
+tbc5g0oy01,65.0,Yes,Healthy,Primary,9,no occurrence,True,False,28,True,2022-02-09T08:27:11+01:00,female,3,True,0
+tbc5g6ds01,76.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,False,28,True,2022-12-05T10:06:56+01:00,male,0,True,0
+tbc5ge4401,44.0,Yes,Parkinson,Secondary,12,no occurrence,True,True,30,True,2021-11-12T13:02:29+01:00,female,5,True,1
+tbc5gm5s01,53.0,No,Parkinson,Secondary,12,PD,True,False,25,True,2022-06-20T13:40:12+02:00,male,11,True,1
+tbc5h9g401,60.0,Yes,Healthy,Secondary,12,PD,True,False,28,True,2022-02-08T09:29:52+01:00,female,13,True,0
+tbc5ht7j01,85.0,No,Parkinson,Secondary,19,PD,True,False,21,True,2022-12-05T10:40:30+01:00,male,2,True,1
+tbc5jzew01,84.0,No,Healthy,Secondary,12,no occurrence,True,True,27,True,2022-10-14T15:03:59+02:00,female,2,True,0
+tbc5kai901,78.0,No,Parkinson,Secondary,10,ADPD,True,False,25,True,2022-03-14T13:25:08+01:00,female,4,True,1
+tbc5klt201,57.0,No,Parkinson,Secondary,12,no occurrence,True,False,27,True,2021-11-18T12:13:00+01:00,female,3,True,1
+tbc5kqw401,66.0,Yes,Parkinson,University,20,no occurrence,True,False,24,True,2022-05-31T11:05:12+02:00,male,0,True,1
+tbc5kux501,50.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,28,True,2021-12-13T08:40:17+01:00,female,9,True,1
+tbc5l1e501,46.0,No,Parkinson,Secondary,16,no occurrence,True,True,23,True,2021-12-02T10:15:19+01:00,male,4,True,1
+tbc5l2o301,65.0,Yes,Healthy,Secondary,15,no occurrence,True,False,27,True,2022-01-20T14:25:53+01:00,male,4,True,0
+tbc5l4be01,65.0,Yes,Parkinson,University,17,no occurrence,True,False,27,True,2022-01-24T09:49:53+01:00,male,0,True,1
+tbc5l5hc01,80.0,Yes,Parkinson,Secondary,11,no occurrence,True,False,24,False,2021-11-09T10:42:19+01:00,male,9,True,1
+tbc5l7ki01,56.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,29,True,2021-11-15T08:59:26+01:00,male,3,True,1
+tbc5l9dx01,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,17,no occurrence,True,False,26,True,2022-02-08T13:38:33+01:00,male,1,True,1
+tbc5lkai01,66.0,Yes,Parkinson,University,18,no occurrence,True,False,29,True,2021-11-15T13:10:42+01:00,female,3,True,1
+tbc5mwr401,63.0,No,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-11-06T12:16:48+01:00,male,0,True,0
+tbc5n59301,81.0,No,Healthy,Primary,12,no occurrence,True,True,26,True,2022-10-14T11:00:11+02:00,male,0,True,0
+tbc5nppl01,72.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-10-14T12:38:23+02:00,female,0,True,0
+tbc5o2yq01,68.0,Yes,Parkinson,University,18,no occurrence,True,False,27,True,2021-11-16T11:03:11+01:00,female,2,True,1
+tbc5oylg01,74.0,Yes,Parkinson,Secondary,15,no occurrence,True,False,24,True,2022-03-02T13:25:12+01:00,male,6,True,1
+tbc5pgpi01,78.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,15,no occurrence,True,False,29,True,2022-03-28T10:37:54+02:00,female,7,True,1
+tbc5psfx01,63.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,28,True,2022-06-06T08:39:39+02:00,male,3,True,1
+tbc5pv0w01,51.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-03-15T08:55:19+01:00,female,8,True,0
+tbc5q17h01,56.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,25,False,2021-11-09T08:39:38+01:00,male,4,True,1
+tbc5q3u101,60.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,26,True,2022-03-14T09:24:38+01:00,male,9,True,1
+tbc5q8dv01,51.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,12,no occurrence,True,False,28,True,2022-05-02T09:46:08+02:00,male,7,True,1
+tbc5qqyr01,70.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,26,True,2021-11-12T12:35:09+01:00,male,0,True,1
+tbc5r6tp01,73.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,24,True,2022-01-11T09:27:58+01:00,male,7,True,1
+tbc5ryf701,76.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,27,True,2022-03-14T10:16:14+01:00,female,5,True,1
+tbc5sonu01,55.0,Yes,Parkinson,Secondary,12,no occurrence,True,False,26,True,2022-01-20T12:14:29+01:00,male,6,True,1
+tbc5ss2001,83.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-10-14T14:52:00+02:00,male,2,True,0
+tbc5taig01,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,12,AD,True,False,25,True,2022-05-11T12:52:32+02:00,male,5,True,1
+tbc5thw001,68.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,26,True,2022-08-18T07:05:44+02:00,male,3,True,1
+tbc5u9nr01,86.0,No,Parkinson,Secondary,9,no occurrence,True,False,26,True,2022-10-14T09:49:25+02:00,female,1,True,1
+tbc5vvon01,69.0,Yes,Healthy,Secondary,16,no occurrence,True,False,26,True,2022-04-17T15:13:18+02:00,female,2,False,0
+tbc5xe1q01,62.0,Yes,Healthy,Primary,9,ADPD,True,False,30,True,2022-01-21T10:39:38+01:00,female,6,True,0
+tbc5xvde01,74.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,17,no occurrence,True,False,25,True,2022-02-04T10:48:42+01:00,male,4,True,1
+tbc5y24h01,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,12,PD,True,False,26,True,2022-09-05T08:23:57+02:00,male,7,True,1
+tbc5yb0k01,81.0,Yes,Parkinson,Primary,9,no occurrence,True,False,28,True,2022-09-27T10:08:30+02:00,female,0,True,1
+tbc5zcus01,67.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,28,True,2022-05-02T11:05:42+02:00,female,3,True,1
+tbc5zdx301,65.0,No,Healthy,Secondary,14,no occurrence,True,False,26,True,2022-05-25T12:01:41+02:00,male,0,False,0
+tbc5zgqz01,64.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,29,True,2023-01-24T09:49:05+01:00,female,1,False,0
+tmp4ju3d01,47.0,Yes,Parkinson,University,17,no occurrence,True,True,26,True,2021-12-17T15:34:07+01:00,female,0,True,1
+u1un0t8301,68.0,Yes,Parkinson,University,18,AD,True,False,25,False,2021-11-02T12:52:29+01:00,male,3,True,1
+u1un0yi101,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,18,no occurrence,True,False,25,True,2022-04-28T15:14:39+02:00,male,2,True,1
+u1un1lq701,68.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,False,27,False,2021-10-05T13:48:24+02:00,male,4,True,0
+u1un3khq01,58.0,Yes,Healthy,University,15,no occurrence,True,False,29,False,2021-06-25T13:30:35+02:00,female,3,True,0
+u1un4twb01,85.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,16,no occurrence,True,True,22,False,2021-06-11T09:47:12+02:00,female,0,True,1
+u1un6uqa01,59.0,Yes,Parkinson,Secondary,15,AD,True,False,27,False,2021-06-06T21:05:56+02:00,female,6,True,1
+u1un8wps01,68.0,No,Healthy,Secondary,13,PD,True,False,26,False,2021-06-03T14:48:39+02:00,female,5,True,0
+u1unay2v01,73.0,Yes,Healthy,University,17,no occurrence,True,False,30,True,2022-05-02T09:45:30+02:00,male,10,True,0
+u1unbdcx01,58.0,No,Healthy,University,18,AD,True,False,29,True,2021-09-25T19:46:58+02:00,male,3,False,0
+u1und5jx01,61.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,13,no occurrence,True,False,26,True,2022-06-01T13:26:47+02:00,male,1,True,1
+u1undpvc01,51.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,False,2021-10-15T09:42:38+02:00,male,0,True,0
+u1une9zx01,52.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,11,no occurrence,True,False,28,False,2021-05-25T11:28:57+02:00,female,2,True,0
+u1unf6on01,65.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,25,False,2021-05-27T14:26:23+02:00,male,6,True,1
+u1ungu1m01,73.0,No,Healthy,Secondary,13,no occurrence,True,False,28,True,2021-12-09T15:28:27+01:00,female,1,True,0
+u1uniqcz01,78.0,Yes,Parkinson,University,16,no occurrence,True,False,27,True,2021-12-14T10:00:50+01:00,female,0,True,1
+u1uniybu01,70.0,Yes,Parkinson,University,20,ADPD,True,False,27,False,2021-04-27T13:13:53+02:00,male,1,True,1
+u1unjvvw01,69.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,13,no occurrence,True,False,22,True,2022-05-17T08:52:05+02:00,male,6,True,1
+u1unkmy101,80.0,Yes,Parkinson,University,17,no occurrence,True,False,22,True,2022-01-24T08:06:26+01:00,female,1,True,1
+u1unm26h01,64.0,Yes,Healthy,Secondary,15,no occurrence,True,False,26,True,2022-01-21T16:10:32+01:00,male,5,True,0
+u1unm9n201,66.0,Yes,Parkinson,University,17,no occurrence,True,False,26,False,2021-10-26T15:09:42+02:00,female,2,True,1
+u1unmepz01,62.0,Yes,Healthy,Secondary,14,AD,True,False,28,False,2021-04-13T13:26:40+02:00,female,1,True,0
+u1unmiek01,66.0,Yes,Parkinson,Secondary,19,no occurrence,True,False,26,False,2021-09-22T11:08:20+02:00,female,9,True,1
+u1unoo4g01,57.0,No,Parkinson,University,16,no occurrence,True,False,30,True,2022-05-24T13:11:18+02:00,male,0,True,1
+u1unospv01,50.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,26,True,2022-02-17T14:20:26+01:00,male,1,True,0
+u1unpvjy01,72.0,Yes,Healthy,University,15,no occurrence,True,False,28,False,2021-09-23T12:17:40+02:00,female,4,True,0
+u1unqsf101,59.0,Yes,Healthy,Secondary,13,AD,True,False,26,False,2021-10-05T15:01:31+02:00,female,2,True,0
+u1unspw301,56.0,No,Healthy,University,16,no occurrence,True,False,30,False,2021-05-25T13:16:03+02:00,female,0,True,0
+u1untjuc01,73.0,No,Parkinson,Secondary,13,no occurrence,True,False,23,True,2022-04-26T11:39:07+02:00,male,1,True,1
+u1unuewr01,64.0,No,Healthy,Secondary,15,AD,True,False,26,False,2021-06-13T11:05:08+02:00,female,0,True,0
+u1unulzu01,55.0,Yes,Healthy,Secondary,15,no occurrence,True,False,26,False,2021-06-06T22:55:27+02:00,female,0,True,0
+u1unuoe101,61.0,Yes,Healthy,University,15,ADPD,True,False,29,False,2021-10-01T10:35:08+02:00,female,1,True,0
+u1unuqot01,78.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,16,no occurrence,True,False,29,True,2021-10-12T10:13:40+02:00,male,0,True,1
+u1unux4701,58.0,Yes,Healthy,University,21,PD,True,False,27,True,2022-05-10T09:35:49+02:00,female,6,True,0
+u1unv52201,72.0,Yes,Parkinson,Secondary,13,PD,True,False,28,True,2022-05-10T12:52:09+02:00,male,0,True,1
+u1unvw3f01,69.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-05-17T11:04:22+02:00,female,4,True,0
+u1unwgpk01,54.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,14,PD,True,False,29,True,2022-05-03T10:12:32+02:00,male,0,True,0
+u1unwlio01,76.0,Yes,Parkinson,University,15,no occurrence,True,False,30,False,2021-11-02T10:15:47+01:00,male,2,True,1
+u1unww6501,74.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Primary,9,AD,True,False,26,False,2021-09-29T12:49:52+02:00,female,5,True,1
+uc9q3gs401,53.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2021-11-23T12:14:47+01:00,female,5,True,0
+uc9q48lh01,50.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2021-11-23T13:39:18+01:00,male,0,True,0
+uc9q4ksp01,78.0,Yes,Healthy,Secondary,12,AD,True,False,28,True,2021-12-03T11:01:42+01:00,female,7,True,0
+uc9q6pkm01,68.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,False,2021-07-30T10:51:39+02:00,male,4,True,0
+uc9q7dnf01,62.0,No,Healthy,University,18,AD,True,False,27,True,2021-11-16T13:02:26+01:00,female,4,True,0
+uc9q7j2j01,59.0,Yes,Healthy,University,19,PD,True,False,29,False,2021-07-13T06:22:59+02:00,female,1,True,0
+uc9q88l401,61.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2021-11-23T13:08:40+01:00,male,0,True,0
+uc9q9e7n01,55.0,Yes,Healthy,University,16,PD,True,False,29,False,2021-05-17T12:19:33+02:00,female,3,True,0
+uc9qc8n801,67.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2021-12-20T13:12:40+01:00,female,1,True,0
+uc9qemgv01,59.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,AD,True,False,28,True,2021-11-16T13:28:16+01:00,female,5,True,0
+uc9qgd7c01,70.0,No,Parkinson,Secondary,13,no occurrence,True,False,21,False,2021-04-14T09:14:58+02:00,male,5,True,1
+uc9qi59801,72.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,Secondary,15,no occurrence,True,False,21,False,2021-06-14T09:44:39+02:00,male,6,True,1
+uc9qisac01,61.0,Yes,Healthy,University,18,no occurrence,True,False,30,False,2021-08-01T16:22:16+02:00,male,0,True,0
+uc9qj5dq01,46.0,Yes,Healthy,University,17,no occurrence,True,True,29,True,2021-12-16T17:25:34+01:00,female,3,True,0
+uc9qji0801,45.0,Yes,Healthy,University,18,no occurrence,True,True,28,True,2021-12-16T17:43:01+01:00,female,5,True,0
+uc9ql7m201,61.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,False,2021-08-03T09:45:09+02:00,female,6,True,0
+uc9qmv5r01,57.0,Yes,Healthy,University,19,no occurrence,True,False,29,False,2021-06-15T10:34:28+02:00,female,4,True,0
+uc9qohv401,77.0,Yes,Parkinson,Secondary,11,PD,True,False,24,False,2021-04-16T10:51:33+02:00,female,3,True,1
+uc9qp64d01,45.0,Yes,Healthy,Secondary,12,no occurrence,True,True,30,False,2021-04-15T18:16:53+02:00,female,3,True,0
+uc9qptoi01,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2021-11-23T12:44:39+01:00,female,0,True,0
+uc9qsbtp01,61.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-06-20T13:40:20+02:00,female,7,False,0
+uc9qsqwv01,66.0,Yes,Parkinson,Secondary,13,no occurrence,True,False,26,False,2021-06-21T11:08:05+02:00,female,9,True,1
+uc9qvr7x01,45.0,Yes,Healthy,University,17,no occurrence,True,True,27,True,2021-11-16T14:06:53+01:00,female,4,True,0
+uc9qywr301,46.0,No,Healthy,University,17,no occurrence,True,True,29,True,2021-12-22T12:49:17+01:00,female,0,True,0
+uw4zeo1h01,60.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,18,no occurrence,True,False,28,True,2023-01-02T14:17:01+01:00,male,3,True,1
+uw4zgqt001,74.0,No,Parkinson,Secondary,14,no occurrence,True,False,26,True,2022-09-16T09:22:14+02:00,female,0,True,1
+v0gu5g4101,51.0,Yes,Healthy,University,15,no occurrence,True,False,30,True,2021-11-12T20:15:36+01:00,female,0,False,0
+v0gu89e801,76.0,Yes,Healthy,Secondary,14,no occurrence,True,False,27,True,2021-11-16T15:25:56+01:00,female,0,False,0
+v0guc40x01,55.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2021-11-10T09:51:21+01:00,male,1,False,0
+v0guq0nl01,77.0,No,Healthy,Primary,7,no occurrence,True,True,26,True,2021-11-16T14:10:41+01:00,female,1,True,0
+v0guy8r201,71.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2021-11-12T14:47:19+01:00,female,0,False,0
+v0guz6qf01,67.0,Yes,Healthy,Secondary,12,no occurrence,True,True,26,True,2021-11-19T15:28:58+01:00,male,11,False,0
+wsnb02xa01,63.0,Yes,Healthy,University,18,AD,True,False,26,True,2022-08-23T20:22:44+02:00,female,0,False,0
+wsnb07um01,65.0,Yes,Healthy,University,18,no occurrence,True,False,26,True,2023-02-06T19:24:27+01:00,male,3,False,0
+wsnb0t8j01,56.0,Yes,Healthy,University,18,AD,True,False,26,True,2021-10-31T18:22:24+01:00,female,4,True,0
+wsnb0xw901,71.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,20,no occurrence,True,False,28,True,2022-06-20T15:43:13+02:00,male,6,False,0
+wsnb11wl01,56.0,Yes,Healthy,University,16,no occurrence,True,False,28,True,2022-11-25T19:12:44+01:00,male,0,False,0
+wsnb15sq01,59.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2023-01-14T12:43:07+01:00,female,7,False,0
+wsnb160p01,56.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-11-19T13:05:27+01:00,male,5,True,0
+wsnb18hj01,63.0,Yes,Healthy,University,18,AD,True,False,27,True,2022-05-10T10:52:10+02:00,female,5,True,0
+wsnb1ga201,56.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,True,2022-09-22T12:45:41+02:00,female,1,True,0
+wsnb214l01,54.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2023-01-30T17:39:42+01:00,female,5,True,0
+wsnb28dk01,65.0,Yes,Healthy,University,20,AD,True,False,29,True,2022-06-01T09:57:53+02:00,male,0,False,0
+wsnb2afr01,73.0,Yes,Healthy,Secondary,17,no occurrence,True,False,29,True,2022-12-13T16:51:08+01:00,male,1,True,0
+wsnb49v701,64.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-12-13T18:38:07+01:00,female,2,True,0
+wsnb4dm901,55.0,Yes,Healthy,University,20,no occurrence,True,False,30,True,2022-09-30T13:29:12+02:00,female,0,True,0
+wsnb4hge01,67.0,Yes,Healthy,University,18,no occurrence,True,False,28,True,2022-07-07T13:51:04+02:00,male,2,False,0
+wsnb4io601,71.0,Yes,Healthy,Primary,10,no occurrence,True,False,28,True,2022-05-05T08:59:09+02:00,female,4,True,0
+wsnb4obl01,54.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-11-19T13:05:08+01:00,female,4,True,0
+wsnb4u5e01,60.0,Yes,Healthy,University,16,no occurrence,True,False,30,True,2023-02-27T18:51:59+01:00,female,6,True,0
+wsnb5zr101,53.0,Yes,Healthy,University,17,no occurrence,True,False,27,True,2022-12-12T17:19:29+01:00,male,2,True,0
+wsnb606j01,55.0,Yes,Healthy,University,16,no occurrence,True,False,29,True,2022-09-19T09:00:10+02:00,male,0,False,0
+wsnb6g5w01,74.0,No,Parkinson,Secondary,23,no occurrence,True,False,22,True,2022-06-30T11:44:12+02:00,female,4,True,1
+wsnb6kp701,71.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,no occurrence,True,False,26,True,2022-07-01T13:54:49+02:00,female,0,False,0
+wsnb6w7701,76.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,21,no occurrence,True,False,27,True,2022-10-12T14:05:33+02:00,male,0,True,0
+wsnb7vhv01,54.0,No,Healthy,Secondary,12,AD,True,False,30,True,2021-11-19T17:04:38+01:00,female,3,True,0
+wsnb7x3e01,70.0,No,Parkinson,University,17,no occurrence,True,False,30,True,2022-01-08T14:01:48+01:00,male,4,True,1
+wsnb81r301,77.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2022-04-13T09:09:20+02:00,female,7,True,0
+wsnb8bgu01,59.0,No,Healthy,University,20,no occurrence,True,False,26,True,2021-11-24T18:09:10+01:00,female,1,True,0
+wsnb8dmn01,73.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2022-03-19T17:12:59+01:00,female,0,True,0
+wsnb8e2t01,54.0,Yes,Healthy,University,16,AD,True,False,26,True,2023-02-15T16:19:21+01:00,female,1,True,0
+wsnb9dbt01,65.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-05-03T15:48:38+02:00,female,3,True,0
+wsnba93901,59.0,No,Parkinson,Secondary,12,no occurrence,True,False,25,True,2022-08-31T12:04:36+02:00,male,1,True,1
+wsnbabvv01,74.0,Yes,Healthy,Secondary,15,no occurrence,True,False,27,True,2022-08-29T11:06:37+02:00,female,4,False,0
+wsnbaiwp01,59.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2021-11-21T15:28:26+01:00,male,2,True,0
+wsnbaove01,60.0,Yes,Healthy,University,18,no occurrence,True,False,26,True,2021-11-19T17:56:02+01:00,male,2,True,0
+wsnbbge401,58.0,Yes,Healthy,Secondary,17,no occurrence,True,False,28,True,2022-06-29T15:06:11+02:00,female,0,False,0
+wsnbc45a01,59.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2021-11-24T19:28:28+01:00,male,4,True,0
+wsnbcnuc01,61.0,No,Parkinson,Secondary,12,no occurrence,True,False,26,True,2022-10-12T09:55:44+02:00,female,1,True,1
+wsnbcqhb01,57.0,No,Healthy,Secondary,12,no occurrence,True,False,29,True,2023-01-30T17:13:16+01:00,male,0,True,0
+wsnbcqjk01,69.0,No,Parkinson,University,18,no occurrence,True,False,27,True,2022-08-31T10:03:47+02:00,male,4,True,1
+wsnbd7g901,63.0,Yes,Healthy,Secondary,15,no occurrence,True,False,26,True,2021-11-01T11:20:40+01:00,female,10,True,0
+wsnbd8j301,63.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-12-19T18:36:50+01:00,male,0,True,0
+wsnbddoy01,78.0,Yes,Healthy,Secondary,13,no occurrence,True,True,29,True,2023-03-09T16:28:23+01:00,female,0,False,0
+wsnbdrtl01,56.0,Yes,Healthy,University,19,no occurrence,True,False,28,True,2021-10-30T16:19:08+02:00,female,0,True,0
+wsnbdw8k01,56.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2023-01-23T16:14:05+01:00,female,4,True,0
+wsnbe35801,59.0,Yes,Healthy,University,17,no occurrence,True,False,30,True,2023-01-29T19:28:42+01:00,female,3,True,0
+wsnbegjd01,52.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Parkinson,University,19,no occurrence,True,False,27,True,2022-08-30T13:06:39+02:00,male,3,True,1
+wsnbeja001,69.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-06-17T08:45:11+02:00,female,0,False,0
+wsnbepgp01,54.0,Yes,Parkinson,University,19,PD,True,False,30,True,2022-07-07T10:33:00+02:00,female,4,True,1
+wsnbesh901,71.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,True,2022-11-16T16:13:17+01:00,female,0,True,0
+wsnbex8201,58.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-09-26T14:30:45+02:00,female,4,True,0
+wsnbgbit01,56.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2022-10-13T13:46:41+02:00,female,3,True,0
+wsnbgq0201,53.0,Yes,Healthy,University,18,PD,True,False,29,True,2022-09-22T13:10:36+02:00,female,8,True,0
+wsnbh3v001,70.0,Yes,Healthy,University,18,no occurrence,True,False,26,True,2023-02-18T11:19:23+01:00,female,4,True,0
+wsnbhjbl01,63.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2023-02-04T15:03:33+01:00,female,2,True,0
+wsnbhovc01,56.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2022-11-18T18:24:54+01:00,male,0,True,0
+wsnbhsz301,56.0,Yes,Healthy,University,18,no occurrence,True,False,29,True,2021-11-24T19:28:31+01:00,female,3,True,0
+wsnbhuuc01,65.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2023-02-14T17:28:16+01:00,female,0,True,0
+wsnbixo201,61.0,No,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-11-22T18:58:52+01:00,female,1,True,0
+wsnbj8pq01,60.0,Yes,Healthy,University,16,no occurrence,True,False,30,True,2023-03-07T19:09:56+01:00,female,7,True,0
+wsnbjyeb01,63.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2022-09-28T17:50:56+02:00,female,2,False,0
+wsnbk3j801,56.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,True,2022-03-17T13:00:42+01:00,female,9,True,0
+wsnbk4lq01,51.0,Yes,Healthy,University,17,no occurrence,True,False,27,True,2022-10-13T13:13:08+02:00,female,1,False,0
+wsnbkcat01,66.0,No,Healthy,Secondary,17,no occurrence,True,False,28,True,2022-09-22T15:49:05+02:00,female,0,False,0
+wsnbkmsz01,58.0,Yes,Healthy,Primary,9,no occurrence,True,False,27,True,2022-12-20T17:12:50+01:00,female,0,True,0
+wsnbkxd501,57.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-11-23T17:35:29+01:00,female,0,True,0
+wsnblj4u01,68.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-09-30T10:09:27+02:00,female,2,True,0
+wsnblpsm01,69.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-06-20T15:42:16+02:00,female,0,False,0
+wsnblrq501,66.0,Yes,Healthy,University,19,no occurrence,True,False,27,True,2022-03-22T15:03:16+01:00,female,7,True,0
+wsnbmt4z01,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-11-26T14:30:43+01:00,female,0,True,0
+wsnbmwdt01,66.0,Yes,Healthy,University,19,no occurrence,True,False,27,True,2022-05-05T13:03:59+02:00,female,6,True,0
+wsnbmzzf01,74.0,No,Healthy,Secondary,13,AD,True,False,26,True,2022-05-16T14:57:06+02:00,female,0,True,0
+wsnbn3px01,63.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,15,no occurrence,True,False,27,True,2022-08-30T13:53:09+02:00,female,1,False,0
+wsnbo3q401,66.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-05-05T13:55:03+02:00,female,4,True,0
+wsnbo4hi01,61.0,No,Parkinson,University,18,no occurrence,True,False,26,True,2022-10-05T09:02:57+02:00,female,0,True,1
+wsnbo99l01,68.0,Yes,Healthy,University,18,no occurrence,True,False,26,True,2023-02-20T22:03:58+01:00,female,3,True,0
+wsnbor3x01,78.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,13,no occurrence,True,True,27,True,2022-03-10T14:41:06+01:00,female,9,True,0
+wsnborpz01,50.0,No,Healthy,Secondary,13,no occurrence,True,False,28,True,2021-11-01T19:27:18+01:00,male,1,True,0
+wsnbotws01,63.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-12-17T14:50:35+01:00,female,0,True,0
+wsnbouib01,57.0,Yes,Healthy,Secondary,12,no occurrence,True,False,29,True,2023-01-03T07:05:37+01:00,female,0,True,0
+wsnbov1e01,82.0,Yes,Parkinson,Secondary,14,PD,True,False,23,True,2022-09-29T10:28:53+02:00,female,4,True,1
+wsnbpcw101,62.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2021-11-25T13:28:56+01:00,female,1,True,0
+wsnbpesw01,54.0,No,Healthy,University,16,no occurrence,True,False,27,True,2022-08-24T16:07:51+02:00,female,2,False,0
+wsnbpjfd01,52.0,No,Healthy,University,16,no occurrence,True,False,29,True,2022-11-16T18:32:27+01:00,female,1,False,0
+wsnbqe4001,66.0,Yes,Healthy,Primary,11,no occurrence,True,False,27,True,2022-09-28T16:56:35+02:00,male,6,False,0
+wsnbqv0b01,68.0,Yes,Healthy,University,19,AD,True,False,28,True,2021-11-25T12:57:56+01:00,female,2,True,0
+wsnbr1th01,62.0,Yes,Healthy,Secondary,13,AD,True,False,29,True,2022-09-20T11:08:59+02:00,female,0,False,0
+wsnbr5vb01,64.0,Yes,Parkinson,Secondary,18,PD,True,False,26,True,2022-08-30T11:07:18+02:00,female,4,True,1
+wsnbrsm601,66.0,Yes,Healthy,University,18,no occurrence,True,True,26,True,2021-11-27T17:19:43+01:00,female,1,True,0
+wsnbrwt501,56.0,Yes,Healthy,University,19,no occurrence,True,False,28,True,2022-11-25T19:12:48+01:00,female,0,False,0
+wsnbrz0t01,69.0,Yes,Healthy,Secondary,17,no occurrence,True,False,27,True,2022-10-12T13:02:10+02:00,female,3,True,0
+wsnbsraz01,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2023-01-23T16:36:41+01:00,male,6,True,0
+wsnbt0yf01,62.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Primary,9,no occurrence,True,False,30,True,2022-12-20T17:41:28+01:00,male,0,False,0
+wsnbt44x01,52.0,Yes,Healthy,University,16,no occurrence,True,False,27,True,2022-11-16T18:24:42+01:00,male,1,False,0
+wsnbuexj01,53.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2023-01-10T17:39:06+01:00,male,6,True,0
+wsnbv63501,66.0,Yes,Healthy,Secondary,16,no occurrence,True,False,27,True,2022-10-12T13:24:42+02:00,female,0,False,0
+wsnbv9x801,75.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,27,True,2022-11-19T14:35:43+01:00,female,3,False,0
+wsnbvac301,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,True,2022-05-25T19:08:41+02:00,female,0,False,0
+wsnbvugp01,52.0,No,Healthy,University,17,AD,True,False,28,True,2022-11-26T15:35:50+01:00,female,4,True,0
+wsnbw9v101,66.0,Yes,Healthy,University,18,no occurrence,True,False,30,True,2022-10-14T09:41:50+02:00,male,4,True,0
+wsnbwi0e01,58.0,Yes,Healthy,Secondary,14,no occurrence,True,False,28,True,2022-06-17T11:58:35+02:00,female,7,False,0
+wsnbwnsa01,56.0,Yes,Healthy,University,17,no occurrence,True,False,29,True,2021-11-26T12:20:01+01:00,female,4,True,0
+wsnbwors01,60.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,True,2023-02-11T11:16:27+01:00,male,4,True,0
+wsnbwrhb01,70.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,17,AD,True,False,27,True,2022-03-10T13:51:31+01:00,male,2,True,0
+wsnbwwl401,66.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,True,2022-06-17T09:13:45+02:00,female,6,False,0
+wsnbx1ou01,71.0,Yes,Healthy,University,17,no occurrence,True,False,26,True,2022-06-01T11:03:38+02:00,male,0,False,0
+wsnbx8my01,58.0,Yes,Healthy,University,19,no occurrence,True,False,28,True,2021-10-27T14:51:07+02:00,female,3,True,0
+wsnbxc6l01,78.0,Yes,Healthy,University,18,no occurrence,True,True,26,True,2022-07-07T10:58:12+02:00,female,1,False,0
+wsnbxl8e01,76.0,Yes,Healthy,University,18,no occurrence,True,False,27,True,2022-03-16T14:57:58+01:00,male,0,True,0
+wsnbxpbv01,67.0,No,Healthy,University,18,AD,True,False,27,True,2022-03-22T15:29:54+01:00,male,1,True,0
+wsnbxvf401,69.0,Yes,Parkinson,University,18,no occurrence,True,False,21,True,2022-02-18T10:16:38+01:00,male,3,True,1
+wsnby0ac01,56.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,no occurrence,True,False,27,True,2022-05-24T17:06:22+02:00,female,4,False,0
+wsnbza0v01,66.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-10-17T11:13:19+02:00,female,6,True,0
+ysw9018f01,61.0,No,Healthy,University,18,no occurrence,True,False,26,True,2021-07-30T09:38:44+02:00,female,2,True,0
+ysw91viq01,63.0,Yes,Healthy,University,17,no occurrence,True,False,27,False,2021-10-21T08:01:23+02:00,female,1,True,0
+ysw926ke01,68.0,Yes,Healthy,University,17,AD,True,False,28,True,2022-02-10T16:08:23+01:00,female,6,True,0
+ysw9274301,68.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-08-25T12:51:43+02:00,female,3,True,0
+ysw9316r01,68.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2021-10-04T14:03:05+02:00,male,1,True,0
+ysw93ei101,77.0,Yes,Healthy,University,23,AD,True,False,27,False,2021-09-30T12:13:26+02:00,female,4,True,0
+ysw94ww401,71.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-07-30T12:59:38+02:00,female,3,True,0
+ysw95p7701,68.0,No,Healthy,Secondary,13,no occurrence,True,False,28,True,2022-02-10T12:53:01+01:00,female,2,True,0
+ysw95pbi01,56.0,Yes,Healthy,University,18,AD,True,False,29,True,2022-02-25T08:46:30+01:00,male,3,True,0
+ysw962l801,65.0,No,Parkinson,University,18,no occurrence,True,False,27,True,2021-11-16T15:41:42+01:00,male,0,True,1
+ysw970jw01,51.0,Yes,Healthy,University,16,no occurrence,True,False,27,True,2021-11-22T13:07:16+01:00,female,3,True,0
+ysw975bp01,66.0,Yes,Healthy,University,19,no occurrence,True,False,27,True,2021-10-04T12:14:16+02:00,female,4,True,0
+ysw97oim01,75.0,Yes,Healthy,University,17,no occurrence,True,False,28,True,2021-11-26T12:35:30+01:00,male,9,True,0
+ysw98dko01,66.0,Yes,Healthy,Secondary,15,no occurrence,True,False,26,False,2021-09-20T17:53:45+02:00,female,4,True,0
+ysw98rbv01,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-02-16T14:53:03+01:00,male,3,True,0
+ysw98w9d01,66.0,Yes,Healthy,Secondary,13,AD,True,False,28,True,2022-02-25T09:50:16+01:00,female,8,True,0
+ysw99i2c01,62.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,True,2022-04-13T14:03:19+02:00,male,4,True,0
+ysw99il501,67.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2021-09-09T12:42:42+02:00,female,4,True,0
+ysw9a5m701,66.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,True,2021-09-29T15:26:49+02:00,female,3,True,0
+ysw9ao9q01,51.0,Yes,Healthy,Secondary,12,no occurrence,True,False,28,False,2021-09-29T08:03:30+02:00,female,2,True,0
+ysw9avix01,69.0,Yes,Healthy,University,24,PD,True,False,30,True,2022-04-25T15:13:59+02:00,female,1,True,0
+ysw9bc7a01,63.0,Yes,Healthy,University,19,no occurrence,True,False,30,True,2022-02-18T12:58:03+01:00,female,7,True,0
+ysw9bjt901,68.0,Yes,Healthy,University,18,AD,True,False,26,True,2022-05-20T15:54:15+02:00,female,0,False,0
+ysw9c7f601,65.0,Yes,Healthy,University,18,no occurrence,True,False,26,False,2021-09-08T12:59:01+02:00,female,7,True,0
+ysw9cybl01,68.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,Secondary,12,no occurrence,True,False,28,False,2021-10-12T07:43:30+02:00,male,7,True,0
+ysw9cye001,59.0,Yes,Healthy,Secondary,14,PD,True,False,26,True,2022-02-24T14:59:48+01:00,female,3,True,0
+ysw9cytw01,64.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,17,AD,True,False,30,False,2021-08-24T15:01:50+02:00,male,0,True,0
+ysw9d05y01,50.0,Yes,Healthy,University,19,no occurrence,True,False,27,False,2021-10-11T15:27:52+02:00,female,5,True,0
+ysw9d43901,78.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,False,2021-09-28T16:10:59+02:00,male,2,True,0
+ysw9dip001,66.0,Yes,Healthy,Secondary,12,no occurrence,True,False,26,True,2022-05-11T15:09:05+02:00,male,1,True,0
+ysw9edsm01,52.0,Yes,Healthy,Secondary,12,no occurrence,True,False,27,True,2021-10-14T13:03:18+02:00,female,4,True,0
+ysw9ewz701,63.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-08-25T14:57:08+02:00,female,3,True,0
+ysw9eyqw01,62.0,Yes,Healthy,University,16,AD,True,False,27,True,2022-01-24T10:52:21+01:00,female,2,True,0
+ysw9ezb801,59.0,Yes,Healthy,Secondary,18,no occurrence,True,False,26,True,2021-10-26T13:09:37+02:00,female,8,True,0
+ysw9gcfe01,72.0,Yes,Healthy,Secondary,13,no occurrence,True,False,27,True,2022-02-24T14:09:46+01:00,female,4,True,0
+ysw9gfle01,58.0,Yes,Healthy,Secondary,14,AD,True,False,28,True,2022-02-16T13:05:00+01:00,female,4,True,0
+ysw9ggct01,63.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-10-18T09:01:30+02:00,female,3,True,0
+ysw9gmsr01,65.0,Yes,Healthy,University,18,no occurrence,True,False,27,True,2021-09-24T12:30:48+02:00,female,1,True,0
+ysw9gshe01,72.0,"Yes, but less than 3 cups of coffee per week (6 cups of black tea)",Healthy,University,18,PD,True,False,30,True,2022-04-06T14:54:38+02:00,male,8,True,0
+ysw9h9dc01,67.0,Yes,Healthy,University,18,no occurrence,True,False,28,False,2021-10-01T15:23:18+02:00,female,4,True,0
+ysw9hfc501,57.0,Yes,Healthy,University,17,AD,True,False,28,False,2021-09-10T07:05:19+02:00,male,4,True,0
+ysw9j3cu01,61.0,Yes,Healthy,University,18,no occurrence,True,False,29,False,2021-09-09T08:37:08+02:00,male,5,True,0
+ysw9l33701,64.0,Yes,Healthy,University,18,no occurrence,True,False,27,True,2022-04-12T12:31:28+02:00,male,0,True,0
+ysw9l7z801,63.0,Yes,Healthy,University,17,PD,True,False,29,True,2022-01-24T10:05:56+01:00,female,3,True,0
+ysw9leff01,51.0,Yes,Healthy,Secondary,12,no occurrence,True,False,30,True,2021-07-23T14:06:52+02:00,female,3,True,0
+ysw9mfi201,74.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-09-28T15:31:46+02:00,female,9,True,0
+ysw9mvkx01,66.0,Yes,Healthy,University,18,ADPD,True,False,26,True,2022-05-11T15:48:25+02:00,female,0,True,0
+ysw9myta01,53.0,Yes,Healthy,University,16,AD,True,False,27,False,2021-10-22T13:27:05+02:00,female,3,True,0
+ysw9na1u01,65.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-10-20T10:04:13+02:00,female,4,True,0
+ysw9np8p01,67.0,Yes,Healthy,Secondary,12,PD,True,False,26,False,2021-08-12T13:08:51+02:00,male,0,False,0
+ysw9nq6z01,54.0,Yes,Healthy,Secondary,12,PD,True,False,27,True,2022-04-26T14:47:44+02:00,female,3,False,0
+ysw9nu5s01,64.0,No,Healthy,Secondary,13,AD,True,False,26,True,2022-03-09T15:50:35+01:00,female,5,True,0
+ysw9ow9l01,59.0,Yes,Healthy,University,20,no occurrence,True,False,27,True,2022-03-10T16:15:12+01:00,female,1,True,0
+ysw9pjx701,73.0,Yes,Healthy,Secondary,14,no occurrence,True,False,26,True,2022-02-03T15:11:11+01:00,male,0,True,0
+ysw9q5gi01,66.0,Yes,Healthy,University,19,no occurrence,True,False,29,True,2022-03-14T09:28:15+01:00,female,1,True,0
+ysw9qrg301,69.0,No,Healthy,University,19,no occurrence,True,False,29,False,2021-08-10T15:03:30+02:00,male,3,True,0
+ysw9qu8c01,60.0,Yes,Healthy,University,17,no occurrence,True,False,26,False,2021-09-02T13:27:05+02:00,male,6,True,0
+ysw9rhd701,60.0,Yes,Healthy,University,17,AD,True,False,30,True,2022-02-18T13:56:12+01:00,male,1,True,0
+ysw9ryv301,70.0,Yes,Healthy,University,23,AD,True,False,29,True,2022-03-09T16:52:23+01:00,female,8,True,0
+ysw9sixj01,71.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-10-06T15:25:42+02:00,female,3,True,0
+ysw9sr8501,81.0,Yes,Healthy,Secondary,13,no occurrence,True,True,26,False,2021-09-08T15:32:43+02:00,female,5,True,0
+ysw9t5dz01,64.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-08-10T13:08:13+02:00,female,6,True,0
+ysw9tfz001,74.0,Yes,Healthy,Secondary,13,no occurrence,True,False,30,False,2021-09-21T16:37:40+02:00,female,10,True,0
+ysw9tmfz01,52.0,Yes,Healthy,Secondary,13,no occurrence,True,False,29,False,2021-08-23T14:11:02+02:00,female,6,True,0
+ysw9tog701,62.0,Yes,Healthy,University,17,no occurrence,True,False,28,False,2021-10-01T10:34:22+02:00,female,4,True,0
+ysw9tts701,70.0,Yes,Healthy,Secondary,13,no occurrence,True,False,28,False,2021-09-08T17:51:25+02:00,female,3,True,0
+ysw9v4uw01,64.0,Yes,Healthy,Secondary,13,PD,True,False,26,True,2021-10-06T07:41:01+02:00,female,4,True,0
+ysw9v7gx01,60.0,Yes,Healthy,Secondary,13,no occurrence,True,False,26,False,2021-09-12T16:37:10+02:00,female,9,True,0
